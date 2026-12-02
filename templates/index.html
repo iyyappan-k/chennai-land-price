@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChennaiLand | Land Price Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        <span class="logo-dot"></span>
+        ChennaiLand
+    </div>
+
+    <div class="nav-links">
+        <a href="#predict">PREDICT</a>
+        <a href="#how-it-works">HOW IT WORKS</a>
+    </div>
+
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <div class="project-credit">
+            PROJECT DONE BY <span>IYYAPPAN K</span>
+        </div>
+
+        <div class="eyebrow">
+            CHENNAI REAL ESTATE · 2026
+            <span></span>
+        </div>
+
+        <h1>
+            Know What
+            <br>
+            <em>Chennai Land</em>
+            <br>
+            Is Worth
+        </h1>
+
+        <p class="hero-description">
+            Hyper-local ML predictions for every neighbourhood —
+            from Anna Nagar to OMR, Adyar to Ambattur.
+            Data-driven valuations in under a second.
+        </p>
+
+        <a href="#predict" class="hero-button">
+            → &nbsp; TRY THE PREDICTOR
+        </a>
+
+    </div>
+
+
+    <!-- LIVE RATES -->
+
+    <div class="rates-card">
+
+        <div class="rates-header">
+
+            <span>LIVE ZONE RATES — CHENNAI</span>
+
+            <span class="live-badge">
+                ● LIVE
+            </span>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Adyar</strong>
+                <small>Trending Up</small>
+            </div>
+
+            <div class="rate-value">
+                ₹17,519
+                <small>/sqft</small>
+            </div>
+
+            <div class="up">
+                ▲ 4.9%
+            </div>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Ambattur</strong>
+                <small>Trending Down</small>
+            </div>
+
+            <div class="rate-value">
+                ₹16,746
+                <small>/sqft</small>
+            </div>
+
+            <div class="down">
+                ▼ 1.2%
+            </div>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Anna Nagar</strong>
+                <small>Trending Up</small>
+            </div>
+
+            <div class="rate-value">
+                ₹16,886
+                <small>/sqft</small>
+            </div>
+
+            <div class="up">
+                ▲ 1.3%
+            </div>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Chrompet</strong>
+                <small>Trending Up</small>
+            </div>
+
+            <div class="rate-value">
+                ₹14,995
+                <small>/sqft</small>
+            </div>
+
+            <div class="up">
+                ▲ 0.7%
+            </div>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Guindy</strong>
+                <small>Trending Up</small>
+            </div>
+
+            <div class="rate-value">
+                ₹15,655
+                <small>/sqft</small>
+            </div>
+
+            <div class="up">
+                ▲ 5.9%
+            </div>
+
+        </div>
+
+
+        <div class="rate-row">
+
+            <div>
+                <strong>Kilpauk</strong>
+                <small>Trending Up</small>
+            </div>
+
+            <div class="rate-value">
+                ₹17,104
+                <small>/sqft</small>
+            </div>
+
+            <div class="up">
+                ▲ 5.3%
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PREDICTOR SECTION ================= -->
+
+<section class="predict-section" id="predict">
+
+    <div class="predict-title">
+
+        <div class="eyebrow light">
+            MACHINE LEARNING · PREDICTION
+        </div>
+
+        <h2>
+            Land <em>Valuation</em>
+        </h2>
+
+    </div>
+
+
+    <div class="prediction-box">
+
+
+        <!-- LEFT FORM -->
+
+        <div class="form-area">
+
+            <form action="/predict" method="POST">
+
+
+                <!-- LOCALITY -->
+
+                <div class="form-group full">
+
+                    <label>LOCALITY</label>
+
+                    <select name="locality" required>
+
+                        <option value="" disabled selected>
+                            Select locality...
+                        </option>
+
+                        {% for locality in localities %}
+                            <option value="{{ locality }}">
+                                {{ locality }}
+                            </option>
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <!-- LAND AREA + PLOT TYPE -->
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>LAND AREA (SQFT)</label>
+
+                        <input
+                            type="number"
+                            name="land_area"
+                            placeholder="e.g. 2400"
+                            min="1"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>PLOT TYPE</label>
+
+                        <select name="plot_type" required>
+
+                            <option value="" disabled selected>
+                                Select plot type...
+                            </option>
+
+                            {% for plot_type in plot_types %}
+                                <option value="{{ plot_type }}">
+                                    {{ plot_type }}
+                                </option>
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROAD WIDTH + FACING -->
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>ROAD WIDTH (FT)</label>
+
+                        <input
+                            type="number"
+                            name="road_width"
+                            placeholder="e.g. 40"
+                            min="1"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>FACING DIRECTION</label>
+
+                        <select name="facing" required>
+
+                            <option value="" disabled selected>
+                                Select direction...
+                            </option>
+
+                            {% for direction in facing_directions %}
+                                <option value="{{ direction }}">
+                                    {{ direction }}
+                                </option>
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INFRASTRUCTURE -->
+
+                <div class="form-group full">
+
+                    <label>NEARBY INFRASTRUCTURE</label>
+
+                    <select name="infrastructure" required>
+
+                        <option value="" disabled selected>
+                            Select infrastructure...
+                        </option>
+
+                        {% for infrastructure in infrastructures %}
+                            <option value="{{ infrastructure }}">
+                                {{ infrastructure }}
+                            </option>
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <!-- BUTTON -->
+
+                <button type="submit" class="predict-button">
+                    → &nbsp; PREDICT LAND PRICE
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- RIGHT RESULT -->
+
+        <div class="result-area">
+
+            <div class="result-label">
+                ESTIMATED VALUE
+            </div>
+
+            {% if prediction %}
+
+                <div class="price">
+                    {{ prediction }}
+                </div>
+
+                <div class="result-message">
+                    Estimated market value
+                </div>
+
+            {% else %}
+
+                <div class="price empty">
+                    ₹<span>_____</span>
+                </div>
+
+                <div class="result-message">
+                    Fill in details and run prediction
+                </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="how-section" id="how-it-works">
+
+    <div class="eyebrow">
+        HOW IT WORKS
+    </div>
+
+    <h2>
+        Data in.
+        <em>Value out.</em>
+    </h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <span>01</span>
+            <h3>Enter Details</h3>
+            <p>
+                Select the locality and enter your land
+                characteristics.
+            </p>
+        </div>
+
+        <div class="step">
+            <span>02</span>
+            <h3>ML Analysis</h3>
+            <p>
+                Our trained Gradient Boosting model
+                analyses the property data.
+            </p>
+        </div>
+
+        <div class="step">
+            <span>03</span>
+            <h3>Get Estimate</h3>
+            <p>
+                Receive an estimated Chennai land value
+                instantly.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div>ChennaiLand</div>
+
+    <div>
+        LAND PRICE PREDICTION · MACHINE LEARNING
+    </div>
+
+</footer>
+
+</body>
+</html>

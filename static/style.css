@@ -1,0 +1,787 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background: #f8f5ef;
+    color: #17120d;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    height: 80px;
+    padding: 0 3.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #d8cec1;
+
+    background: #f8f5ef;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+
+.logo-dot {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+    background: #d17a0b;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+}
+
+
+.nav-links a {
+    color: #806f5f;
+    text-decoration: none;
+
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+
+    letter-spacing: 1.5px;
+
+    transition: 0.25s;
+}
+
+
+.nav-links a:hover {
+    color: #d17a0b;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 680px;
+
+    padding: 105px 3.5% 90px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+
+    background: #f8f5ef;
+}
+
+
+.hero-left {
+    max-width: 700px;
+}
+
+
+/* PROJECT CREDIT */
+
+.project-credit {
+    margin-bottom: 25px;
+
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+
+    letter-spacing: 2.5px;
+
+    color: #8d7b69;
+}
+
+
+.project-credit span {
+    color: #d17a0b;
+}
+
+
+/* SMALL LABEL */
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-bottom: 28px;
+
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+
+    letter-spacing: 2.5px;
+
+    color: #d17a0b;
+}
+
+
+.eyebrow span {
+    width: 43px;
+    height: 1px;
+    background: #d17a0b;
+}
+
+
+/* HERO TITLE */
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(60px, 6vw, 92px);
+
+    line-height: 0.98;
+
+    font-weight: 500;
+
+    letter-spacing: -3px;
+}
+
+
+.hero h1 em {
+    color: #d17a0b;
+    font-weight: 500;
+}
+
+
+/* DESCRIPTION */
+
+.hero-description {
+    max-width: 680px;
+
+    margin-top: 35px;
+    margin-bottom: 38px;
+
+    font-size: 17px;
+    line-height: 1.8;
+
+    color: #887668;
+}
+
+
+/* HERO BUTTON */
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 18px 35px;
+
+    background: #181109;
+    color: white;
+
+    text-decoration: none;
+
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+
+    letter-spacing: 1.5px;
+
+    transition: 0.3s;
+}
+
+
+.hero-button:hover {
+    background: #d17a0b;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   LIVE RATE CARD
+========================================= */
+
+.rates-card {
+    width: 100%;
+
+    border: 1px solid #d7ccbf;
+
+    background: #fffdfa;
+
+    box-shadow: 0 15px 35px rgba(60, 40, 20, 0.07);
+}
+
+
+.rates-header {
+    height: 67px;
+
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #ded5cb;
+
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    color: #887668;
+}
+
+
+.live-badge {
+    padding: 7px 13px;
+
+    background: #c93636;
+    color: white;
+
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+
+    letter-spacing: 1px;
+}
+
+
+.rate-row {
+    min-height: 80px;
+
+    padding: 0 30px;
+
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 15px;
+
+    align-items: center;
+
+    border-bottom: 1px solid #eee7df;
+}
+
+
+.rate-row:last-child {
+    border-bottom: none;
+}
+
+
+.rate-row strong {
+    display: block;
+
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+
+.rate-row small {
+    display: block;
+
+    margin-top: 3px;
+
+    font-size: 12px;
+
+    color: #9a8879;
+}
+
+
+.rate-value {
+    text-align: right;
+
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+}
+
+
+.rate-value small {
+    display: inline;
+}
+
+
+.up,
+.down {
+    padding: 5px 8px;
+
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+}
+
+
+.up {
+    color: #237443;
+    background: #e7f3e9;
+}
+
+
+.down {
+    color: #bd3333;
+    background: #f9e6e6;
+}
+
+
+/* =========================================
+   PREDICTION SECTION
+========================================= */
+
+.predict-section {
+    padding: 90px 2.5% 110px;
+
+    background: #1b130a;
+    color: white;
+}
+
+
+.predict-title {
+    margin-bottom: 45px;
+    padding-left: 1%;
+}
+
+
+.predict-title .eyebrow {
+    margin-bottom: 20px;
+}
+
+
+.eyebrow.light {
+    color: #d17a0b;
+}
+
+
+.predict-title h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(55px, 6vw, 82px);
+
+    font-weight: 500;
+    line-height: 1;
+}
+
+
+.predict-title h2 em {
+    color: #d17a0b;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   PREDICTION BOX
+========================================= */
+
+.prediction-box {
+    min-height: 580px;
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+
+    background: #2d261d;
+}
+
+
+/* FORM */
+
+.form-area {
+    padding: 65px 60px;
+
+    border-right: 1px solid #19140e;
+}
+
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+
+.form-group.full {
+    width: 100%;
+}
+
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+
+label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    color: #a79787;
+}
+
+
+input,
+select {
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 19px;
+
+    border: 1px solid #50473d;
+
+    border-radius: 0;
+
+    outline: none;
+
+    background: #383229;
+    color: white;
+
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+
+    transition: 0.25s;
+}
+
+
+input::placeholder {
+    color: #685c4e;
+}
+
+
+input:focus,
+select:focus {
+    border-color: #d17a0b;
+}
+
+
+select {
+    cursor: pointer;
+}
+
+
+select option {
+    background: #2d261d;
+    color: white;
+}
+
+
+/* =========================================
+   PREDICT BUTTON
+========================================= */
+
+.predict-button {
+    width: 100%;
+
+    height: 60px;
+
+    margin-top: 0;
+
+    border: none;
+    border-radius: 0;
+
+    background: #d17a0b;
+    color: #1b130a;
+
+    font-family: "DM Mono", monospace;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.predict-button:hover {
+    background: #ed941f;
+    transform: none;
+}
+
+
+/* =========================================
+   RESULT AREA
+========================================= */
+
+.result-area {
+    padding: 65px 60px;
+
+    background: #312a21;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+}
+
+
+.result-label {
+    margin-bottom: 42px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 12px;
+
+    letter-spacing: 2.5px;
+
+    color: #d17a0b;
+}
+
+
+.price {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(50px, 5vw, 78px);
+
+    line-height: 1;
+
+    color: white;
+
+    word-break: break-word;
+}
+
+
+.price.empty {
+    color: #9c8e80;
+}
+
+
+.price.empty span {
+    color: white;
+}
+
+
+.result-message {
+    margin-top: 30px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    color: #8e8174;
+}
+
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.how-section {
+    padding: 110px 7%;
+
+    background: #f8f5ef;
+}
+
+
+.how-section h2 {
+    margin-bottom: 70px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(50px, 5vw, 75px);
+
+    font-weight: 500;
+
+    line-height: 1;
+}
+
+
+.how-section h2 em {
+    color: #d17a0b;
+}
+
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+
+.step {
+    border-top: 1px solid #cfc3b5;
+    padding-top: 25px;
+}
+
+
+.step span {
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+    color: #d17a0b;
+}
+
+
+.step h3 {
+    margin-top: 20px;
+    margin-bottom: 13px;
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 25px;
+    font-weight: 500;
+}
+
+
+.step p {
+    color: #857568;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 28px 4%;
+
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid #d7ccbf;
+
+    background: #f8f5ef;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    color: #927f6e;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 70px;
+    }
+
+    .rates-card {
+        max-width: 750px;
+    }
+
+    .prediction-box {
+        grid-template-columns: 1fr;
+    }
+
+    .form-area {
+        border-right: none;
+        border-bottom: 1px solid #19140e;
+    }
+
+    .result-area {
+        min-height: 350px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: 70px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+
+    .hero h1 {
+        font-size: 55px;
+        letter-spacing: -2px;
+    }
+
+
+    .project-credit {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+
+    .rates-header {
+        padding: 0 15px;
+        font-size: 9px;
+    }
+
+
+    .rate-row {
+        padding: 15px;
+        grid-template-columns: 1fr auto;
+    }
+
+
+    .rate-row .up,
+    .rate-row .down {
+        display: none;
+    }
+
+
+    .form-area,
+    .result-area {
+        padding: 40px 25px;
+    }
+
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+
+    .predict-title {
+        padding-left: 0;
+    }
+
+
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
