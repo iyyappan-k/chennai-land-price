@@ -1,0 +1,1001 @@
+ID,Locality,Land_Area_sqft,Plot_Type,Road_Width_ft,Facing_Direction,Nearby_Infrastructure,Total_Price_INR,Price_per_sqft_INR
+1,Velachery,3881,Residential,20,East,Highway access,55239000,14233
+2,Virugambakkam,1074,Residential,15,South,School / Hospital cluster,15993000,14891
+3,Avadi,1017,Commercial,35,South,School / Hospital cluster,8176000,8039
+4,Medavakkam,4200,Residential,10,West,School / Hospital cluster,34072000,8112
+5,Porur,1554,Residential,25,North,School / Hospital cluster,15135000,9739
+6,Velachery,1805,Residential,20,West,Metro within 1 km,25280000,14006
+7,Chromepet,4720,Residential,30,South,Metro within 1 km,50772000,10757
+8,Medavakkam,2590,Residential,10,South,Metro within 1 km,21039000,8123
+9,Medavakkam,4172,Residential,15,North,IT park / SEZ nearby,42014000,10070
+10,Guindy,4758,Residential,20,East,IT park / SEZ nearby,80896000,17002
+11,Porur,3313,Residential,40,East,Highway access,45916000,13859
+12,Anna Nagar,2803,Commercial,40,South,Metro within 1 km,77750000,27738
+13,Nerkundram,3720,Commercial,35,East,IT park / SEZ nearby,63463000,17060
+14,Sholinganallur,1566,Residential,35,South,School / Hospital cluster,15578000,9948
+15,Adyar,4032,Residential,15,North,School / Hospital cluster,82884000,20557
+16,Nerkundram,1288,Residential,15,North,Metro within 1 km,17449000,13547
+17,Koyambedu,4301,Commercial,35,South,Highway access,95560000,22218
+18,Sholinganallur,941,Residential,25,North,Highway access,9630000,10234
+19,Sholinganallur,2324,Residential,25,West,School / Hospital cluster,24268000,10442
+20,Poonamallee,2392,Residential,20,West,Highway access,16117000,6738
+21,Pallavaram,2359,Residential,30,North,Metro within 1 km,23746000,10066
+22,Mogappair,3812,Residential,20,South,School / Hospital cluster,47403000,12435
+23,Avadi,1589,Commercial,30,South,IT park / SEZ nearby,12609000,7935
+24,Avadi,2862,Residential,15,North,IT park / SEZ nearby,19396000,6777
+25,Chromepet,3082,Residential,10,East,Highway access,28914000,9382
+26,Sholinganallur,1551,Residential,20,West,School / Hospital cluster,16236000,10468
+27,Virugambakkam,1322,Commercial,20,East,School / Hospital cluster,20592000,15576
+28,Anna Nagar,3989,Residential,30,South,IT park / SEZ nearby,86470000,21677
+29,T. Nagar,2679,Commercial,15,South,School / Hospital cluster,66840000,24950
+30,Chromepet,3317,Residential,15,East,School / Hospital cluster,38283000,11541
+31,Velachery,2932,Residential,40,North,School / Hospital cluster,44174000,15066
+32,Tambaram,3976,Residential,30,East,Highway access,34336000,8636
+33,Velachery,2100,Residential,15,East,School / Hospital cluster,29167000,13889
+34,Vadapalani,885,Residential,35,West,Metro within 1 km,17205000,19441
+35,Guindy,4095,Commercial,25,West,Highway access,98599000,24078
+36,Ambattur,2665,Residential,40,East,School / Hospital cluster,24945000,9360
+37,Vadapalani,1368,Residential,35,East,School / Hospital cluster,23853000,17436
+38,Tambaram,3657,Residential,10,South,Metro within 1 km,26682000,7296
+39,Nerkundram,2761,Commercial,20,West,Highway access,39893000,14449
+40,Virugambakkam,3893,Commercial,40,West,IT park / SEZ nearby,83157000,21361
+41,Avadi,1546,Residential,10,South,IT park / SEZ nearby,8662000,5603
+42,Velachery,3935,Commercial,20,North,Highway access,62196000,15806
+43,Sholinganallur,4750,Residential,25,West,School / Hospital cluster,48845000,10283
+44,Porur,2081,Residential,15,West,School / Hospital cluster,25298000,12157
+45,Avadi,2501,Commercial,35,North,IT park / SEZ nearby,22679000,9068
+46,Anna Nagar,4051,Commercial,30,West,IT park / SEZ nearby,127809000,31550
+47,Ambattur,4664,Residential,35,West,IT park / SEZ nearby,43615000,9351
+48,Poonamallee,654,Residential,25,North,Metro within 1 km,4781000,7310
+49,Guindy,2423,Residential,10,North,IT park / SEZ nearby,41153000,16984
+50,Vadapalani,4062,Commercial,30,East,Metro within 1 km,84109000,20706
+51,Porur,3679,Residential,15,South,Highway access,37336000,10148
+52,Guindy,1432,Residential,25,South,School / Hospital cluster,25469000,17786
+53,Nerkundram,3406,Residential,30,North,IT park / SEZ nearby,45220000,13277
+54,Adyar,3090,Residential,25,North,School / Hospital cluster,67284000,21775
+55,Pallavaram,927,Residential,25,West,School / Hospital cluster,9558000,10311
+56,Guindy,3910,Commercial,15,East,IT park / SEZ nearby,83994000,21482
+57,Vadapalani,3900,Residential,40,East,IT park / SEZ nearby,86008000,22053
+58,Sholinganallur,4275,Residential,20,North,Highway access,42323000,9900
+59,Nerkundram,3654,Residential,30,West,Metro within 1 km,55602000,15217
+60,Pallavaram,2743,Commercial,15,West,Metro within 1 km,33775000,12313
+61,Guindy,1911,Residential,25,South,School / Hospital cluster,35932000,18803
+62,Ambattur,3791,Residential,15,South,IT park / SEZ nearby,27805000,7334
+63,Mogappair,3138,Commercial,40,West,Highway access,65403000,20842
+64,Avadi,4583,Commercial,20,South,Highway access,33891000,7395
+65,Porur,764,Commercial,35,North,Highway access,11815000,15465
+66,Ambattur,1422,Commercial,30,West,Highway access,15212000,10698
+67,Porur,1543,Residential,20,South,Highway access,15996000,10367
+68,Mogappair,1374,Commercial,10,East,Metro within 1 km,23344000,16990
+69,Perungudi,2798,Residential,30,West,Metro within 1 km,40080000,14325
+70,Vadapalani,3756,Commercial,20,West,Metro within 1 km,85736000,22826
+71,Avadi,4295,Commercial,25,East,IT park / SEZ nearby,33945000,7903
+72,Perungudi,4052,Commercial,30,North,School / Hospital cluster,73615000,18168
+73,Tambaram,1514,Residential,30,East,Highway access,12973000,8569
+74,Avadi,1908,Residential,15,West,IT park / SEZ nearby,12609000,6608
+75,Perungudi,4777,Residential,25,North,Highway access,85209000,17837
+76,Koyambedu,1113,Commercial,10,South,Metro within 1 km,20184000,18135
+77,Velachery,2520,Commercial,35,South,IT park / SEZ nearby,46065000,18280
+78,Tambaram,4194,Residential,40,South,Metro within 1 km,42911000,10232
+79,Koyambedu,2009,Residential,20,West,Highway access,34045000,16946
+80,Sholinganallur,3790,Residential,15,East,Highway access,38963000,10280
+81,Porur,2155,Commercial,20,North,School / Hospital cluster,25442000,11806
+82,Medavakkam,1404,Commercial,10,South,Highway access,15536000,11066
+83,Chromepet,1879,Residential,10,North,Metro within 1 km,17384000,9252
+84,Poonamallee,4177,Residential,30,West,Highway access,27742000,6642
+85,Porur,3501,Commercial,40,South,School / Hospital cluster,45020000,12859
+86,Anna Nagar,1987,Commercial,10,West,School / Hospital cluster,42752000,21516
+87,Anna Nagar,3361,Residential,20,East,Metro within 1 km,83817000,24938
+88,Koyambedu,3279,Residential,25,West,IT park / SEZ nearby,63870000,19478
+89,T. Nagar,2706,Residential,25,West,Highway access,69816000,25800
+90,Pallavaram,3368,Residential,30,East,School / Hospital cluster,34906000,10364
+91,Velachery,4553,Residential,35,North,Highway access,61582000,13526
+92,Tambaram,3786,Residential,20,East,Highway access,29845000,7883
+93,Velachery,3880,Commercial,20,East,IT park / SEZ nearby,59661000,15377
+94,Tambaram,3173,Residential,10,West,School / Hospital cluster,24058000,7582
+95,Porur,3199,Commercial,40,North,Highway access,44937000,14047
+96,Sholinganallur,4633,Residential,20,South,School / Hospital cluster,44019000,9501
+97,Nerkundram,836,Residential,15,East,Metro within 1 km,11211000,13410
+98,Koyambedu,1904,Residential,35,North,Metro within 1 km,32330000,16980
+99,Mogappair,4030,Residential,10,East,Highway access,54079000,13419
+100,T. Nagar,1901,Commercial,15,East,School / Hospital cluster,54040000,28427
+101,Anna Nagar,3141,Commercial,30,East,Highway access,95598000,30436
+102,Sholinganallur,2651,Residential,25,East,School / Hospital cluster,26750000,10091
+103,Porur,1041,Residential,30,West,School / Hospital cluster,10535000,10120
+104,Anna Nagar,2676,Commercial,25,North,IT park / SEZ nearby,72836000,27218
+105,Koyambedu,3780,Residential,30,North,IT park / SEZ nearby,64950000,17183
+106,Anna Nagar,3257,Residential,20,North,IT park / SEZ nearby,74012000,22724
+107,T. Nagar,4398,Commercial,15,East,Highway access,114632000,26065
+108,Avadi,1404,Residential,25,West,IT park / SEZ nearby,8625000,6143
+109,Ambattur,674,Residential,10,East,IT park / SEZ nearby,4739000,7031
+110,Anna Nagar,2775,Residential,15,East,Metro within 1 km,66915000,24114
+111,Koyambedu,4524,Commercial,10,North,School / Hospital cluster,83438000,18443
+112,T. Nagar,2689,Residential,15,East,School / Hospital cluster,56514000,21017
+113,Ambattur,640,Residential,15,South,IT park / SEZ nearby,4814000,7522
+114,Velachery,2681,Commercial,30,East,School / Hospital cluster,45279000,16889
+115,Tambaram,2222,Residential,25,South,Metro within 1 km,18009000,8105
+116,Avadi,941,Commercial,25,East,Metro within 1 km,7290000,7747
+117,Avadi,4652,Residential,40,West,IT park / SEZ nearby,31215000,6710
+118,Pallavaram,2674,Commercial,15,West,Metro within 1 km,32147000,12022
+119,Perungudi,1245,Residential,20,North,School / Hospital cluster,16197000,13010
+120,Chromepet,1209,Residential,20,East,Highway access,11493000,9506
+121,Velachery,1054,Residential,10,South,School / Hospital cluster,12625000,11978
+122,Poonamallee,3553,Residential,10,South,Highway access,20060000,5646
+123,Virugambakkam,2308,Commercial,30,East,IT park / SEZ nearby,45966000,19916
+124,Guindy,4072,Commercial,15,South,Highway access,73925000,18154
+125,T. Nagar,3569,Residential,10,West,Metro within 1 km,84138000,23575
+126,Velachery,3628,Residential,10,South,School / Hospital cluster,39610000,10918
+127,Perungudi,3281,Commercial,35,North,Highway access,67472000,20564
+128,Avadi,4229,Commercial,15,West,School / Hospital cluster,28085000,6641
+129,Medavakkam,3667,Residential,30,West,IT park / SEZ nearby,36672000,10001
+130,Guindy,1986,Residential,10,West,IT park / SEZ nearby,35583000,17917
+131,Perungudi,4376,Residential,30,East,Metro within 1 km,65335000,14930
+132,Velachery,3466,Residential,25,East,IT park / SEZ nearby,46777000,13496
+133,Chromepet,3963,Residential,30,West,Highway access,37344000,9423
+134,Nerkundram,4724,Residential,20,East,IT park / SEZ nearby,64386000,13630
+135,Pallavaram,748,Residential,20,South,Metro within 1 km,7349000,9825
+136,Perungudi,4450,Commercial,30,East,School / Hospital cluster,78381000,17614
+137,Adyar,2658,Residential,20,East,School / Hospital cluster,50399000,18961
+138,Sholinganallur,1736,Residential,25,West,IT park / SEZ nearby,15590000,8980
+139,Sholinganallur,786,Residential,15,North,Highway access,8941000,11375
+140,Virugambakkam,3454,Residential,20,North,Metro within 1 km,63936000,18511
+141,Medavakkam,1850,Residential,20,North,Highway access,17683000,9558
+142,Velachery,1933,Residential,30,South,Metro within 1 km,24569000,12710
+143,Koyambedu,4793,Residential,25,East,IT park / SEZ nearby,97113000,20261
+144,Koyambedu,4750,Residential,40,North,Metro within 1 km,102971000,21678
+145,Virugambakkam,3311,Residential,40,West,Metro within 1 km,56247000,16988
+146,Perungudi,2385,Residential,40,North,IT park / SEZ nearby,38281000,16051
+147,Tambaram,1350,Commercial,40,North,Highway access,15329000,11355
+148,Anna Nagar,2362,Residential,15,East,IT park / SEZ nearby,46765000,19799
+149,Velachery,4520,Commercial,30,East,Metro within 1 km,86972000,19242
+150,Adyar,1081,Residential,30,East,IT park / SEZ nearby,23015000,21290
+151,Porur,753,Residential,35,South,Metro within 1 km,8351000,11090
+152,Tambaram,2124,Residential,25,South,IT park / SEZ nearby,15901000,7486
+153,T. Nagar,2720,Residential,40,North,School / Hospital cluster,66219000,24345
+154,Koyambedu,2943,Commercial,15,East,School / Hospital cluster,55629000,18902
+155,Chromepet,1840,Residential,25,North,IT park / SEZ nearby,21492000,11680
+156,Pallavaram,660,Commercial,40,West,Highway access,8299000,12574
+157,Sholinganallur,1538,Residential,15,West,Metro within 1 km,17175000,11167
+158,Avadi,2239,Residential,25,East,School / Hospital cluster,15238000,6806
+159,Tambaram,4720,Residential,30,East,Highway access,41638000,8822
+160,Virugambakkam,4169,Residential,30,West,Metro within 1 km,70236000,16847
+161,Poonamallee,1852,Residential,10,East,School / Hospital cluster,11418000,6165
+162,Poonamallee,771,Residential,20,South,School / Hospital cluster,4758000,6171
+163,Virugambakkam,2058,Residential,40,South,IT park / SEZ nearby,30118000,14635
+164,Sholinganallur,4149,Residential,35,East,Metro within 1 km,54522000,13141
+165,Velachery,4797,Commercial,25,West,Highway access,69067000,14398
+166,Nerkundram,2922,Commercial,35,North,Highway access,47028000,16094
+167,Anna Nagar,2236,Commercial,10,East,Highway access,63680000,28479
+168,Poonamallee,3715,Residential,20,East,Metro within 1 km,27791000,7481
+169,T. Nagar,4690,Residential,25,North,Highway access,123942000,26427
+170,Poonamallee,3604,Residential,15,East,Highway access,26922000,7470
+171,Poonamallee,929,Commercial,40,North,Highway access,7274000,7830
+172,Poonamallee,4240,Residential,20,West,IT park / SEZ nearby,26755000,6310
+173,Nerkundram,4494,Residential,30,South,IT park / SEZ nearby,59951000,13340
+174,Nerkundram,4707,Commercial,10,West,Metro within 1 km,67949000,14436
+175,T. Nagar,1941,Residential,20,South,Metro within 1 km,45919000,23657
+176,Koyambedu,4263,Residential,40,North,Highway access,85620000,20084
+177,Koyambedu,815,Residential,20,South,IT park / SEZ nearby,14767000,18119
+178,Chromepet,938,Residential,40,West,School / Hospital cluster,9912000,10567
+179,Nerkundram,4662,Residential,30,South,School / Hospital cluster,57515000,12337
+180,Sholinganallur,3308,Residential,25,North,Highway access,35219000,10647
+181,Adyar,3752,Residential,15,South,Highway access,72103000,19217
+182,Guindy,2350,Residential,30,East,IT park / SEZ nearby,41527000,17671
+183,Medavakkam,3021,Commercial,15,West,IT park / SEZ nearby,30338000,10042
+184,Poonamallee,1309,Residential,25,East,IT park / SEZ nearby,10734000,8200
+185,Adyar,4326,Residential,20,North,Metro within 1 km,96106000,22216
+186,T. Nagar,4242,Residential,15,South,Metro within 1 km,102643000,24197
+187,Virugambakkam,4593,Commercial,10,East,Highway access,86628000,18861
+188,Nerkundram,1088,Residential,10,East,Metro within 1 km,14396000,13232
+189,Adyar,646,Residential,40,South,IT park / SEZ nearby,14954000,23149
+190,Medavakkam,3959,Commercial,30,South,IT park / SEZ nearby,42734000,10794
+191,Mogappair,1000,Commercial,25,West,Metro within 1 km,17565000,17565
+192,Mogappair,4590,Residential,40,East,School / Hospital cluster,66011000,14381
+193,Koyambedu,3757,Commercial,30,East,Highway access,82467000,21950
+194,Tambaram,990,Residential,30,North,School / Hospital cluster,8031000,8112
+195,Adyar,4453,Residential,40,West,Highway access,101981000,22902
+196,Mogappair,1228,Residential,35,North,School / Hospital cluster,18013000,14669
+197,Anna Nagar,3530,Residential,30,East,Metro within 1 km,90918000,25756
+198,Virugambakkam,2121,Commercial,35,North,Highway access,41089000,19372
+199,Guindy,1426,Residential,10,East,Highway access,24022000,16846
+200,Chromepet,2100,Residential,10,East,Highway access,18233000,8682
+201,Anna Nagar,3894,Commercial,30,North,IT park / SEZ nearby,135332000,34754
+202,Chromepet,3019,Commercial,10,North,IT park / SEZ nearby,31771000,10524
+203,Virugambakkam,1534,Residential,25,South,School / Hospital cluster,21722000,14160
+204,Velachery,3642,Residential,35,South,Metro within 1 km,56412000,15489
+205,Virugambakkam,2066,Residential,35,South,IT park / SEZ nearby,32720000,15837
+206,Tambaram,4161,Commercial,30,East,Highway access,46375000,11145
+207,Koyambedu,1214,Residential,10,North,IT park / SEZ nearby,19858000,16357
+208,Porur,1782,Commercial,15,West,Metro within 1 km,23916000,13421
+209,Velachery,3823,Residential,40,East,IT park / SEZ nearby,54763000,14325
+210,Vadapalani,3267,Residential,40,West,Highway access,55097000,16865
+211,Porur,730,Residential,35,North,School / Hospital cluster,8525000,11678
+212,Koyambedu,3583,Residential,30,East,Highway access,65452000,18267
+213,Medavakkam,638,Residential,30,West,Metro within 1 km,5635000,8832
+214,Vadapalani,4559,Commercial,25,West,School / Hospital cluster,92928000,20383
+215,Pallavaram,4187,Residential,20,South,IT park / SEZ nearby,37573000,8974
+216,Anna Nagar,1520,Residential,20,South,IT park / SEZ nearby,33742000,22199
+217,Velachery,3369,Commercial,35,South,IT park / SEZ nearby,61536000,18265
+218,Mogappair,4711,Residential,40,East,School / Hospital cluster,68999000,14646
+219,Mogappair,1092,Commercial,25,North,Highway access,17462000,15991
+220,Virugambakkam,1731,Residential,25,North,School / Hospital cluster,27635000,15965
+221,Poonamallee,4121,Residential,25,South,School / Hospital cluster,31139000,7556
+222,Nerkundram,910,Residential,35,South,Metro within 1 km,14108000,15503
+223,Koyambedu,1338,Residential,20,South,School / Hospital cluster,19082000,14262
+224,Mogappair,3841,Commercial,40,West,IT park / SEZ nearby,75529000,19664
+225,Sholinganallur,1145,Residential,25,South,Highway access,11502000,10045
+226,T. Nagar,3061,Residential,40,West,Highway access,78974000,25800
+227,T. Nagar,2404,Residential,10,North,Highway access,56460000,23486
+228,Tambaram,3812,Residential,30,East,IT park / SEZ nearby,32435000,8509
+229,Tambaram,4410,Commercial,30,East,IT park / SEZ nearby,50996000,11564
+230,Anna Nagar,1413,Residential,40,East,IT park / SEZ nearby,37851000,26788
+231,Chromepet,4724,Residential,15,East,IT park / SEZ nearby,54802000,11601
+232,Mogappair,2632,Commercial,15,West,IT park / SEZ nearby,37465000,14234
+233,Mogappair,844,Residential,35,West,School / Hospital cluster,11647000,13800
+234,Anna Nagar,871,Commercial,35,South,IT park / SEZ nearby,20211000,23204
+235,Virugambakkam,4111,Residential,30,West,IT park / SEZ nearby,63707000,15497
+236,Koyambedu,2371,Residential,10,South,IT park / SEZ nearby,30446000,12841
+237,Virugambakkam,1862,Residential,20,South,IT park / SEZ nearby,28880000,15510
+238,Medavakkam,3024,Commercial,20,East,Highway access,34764000,11496
+239,Poonamallee,1520,Commercial,35,West,IT park / SEZ nearby,12991000,8547
+240,Porur,4030,Residential,10,West,School / Hospital cluster,39866000,9892
+241,Guindy,3224,Residential,35,South,School / Hospital cluster,60781000,18853
+242,Adyar,4360,Residential,20,South,School / Hospital cluster,80581000,18482
+243,Porur,2650,Residential,40,North,Metro within 1 km,31868000,12026
+244,Virugambakkam,4100,Residential,35,North,Highway access,64906000,15831
+245,Anna Nagar,1765,Commercial,25,South,IT park / SEZ nearby,45684000,25883
+246,Mogappair,975,Residential,40,North,Metro within 1 km,14278000,14644
+247,Anna Nagar,2633,Residential,35,North,IT park / SEZ nearby,62423000,23708
+248,Vadapalani,745,Residential,30,South,Metro within 1 km,12975000,17416
+249,Ambattur,1031,Residential,35,South,Metro within 1 km,9403000,9120
+250,Vadapalani,1304,Residential,30,West,School / Hospital cluster,23602000,18100
+251,Nerkundram,3232,Residential,10,South,School / Hospital cluster,38033000,11768
+252,Anna Nagar,1563,Commercial,20,South,Metro within 1 km,41191000,26354
+253,Mogappair,2834,Residential,40,East,School / Hospital cluster,43244000,15259
+254,Tambaram,2641,Residential,40,West,Metro within 1 km,20534000,7775
+255,Guindy,2428,Residential,15,West,Highway access,41087000,16922
+256,Koyambedu,2708,Commercial,15,West,School / Hospital cluster,52466000,19374
+257,Guindy,4668,Commercial,20,East,School / Hospital cluster,98889000,21184
+258,Koyambedu,1538,Residential,15,South,School / Hospital cluster,24512000,15938
+259,Ambattur,1406,Residential,40,West,Highway access,11640000,8279
+260,Mogappair,2063,Residential,35,West,Metro within 1 km,28870000,13994
+261,Virugambakkam,4015,Residential,10,North,IT park / SEZ nearby,60224000,15000
+262,Porur,610,Residential,10,West,School / Hospital cluster,5804000,9515
+263,Velachery,2468,Residential,20,South,Metro within 1 km,26042000,10552
+264,Anna Nagar,1484,Residential,15,South,Highway access,27387000,18455
+265,Poonamallee,4164,Commercial,35,North,IT park / SEZ nearby,39656000,9524
+266,Koyambedu,1989,Commercial,10,West,School / Hospital cluster,39527000,19873
+267,Mogappair,4001,Residential,10,West,Highway access,42061000,10513
+268,Sholinganallur,1424,Residential,25,West,Highway access,13765000,9666
+269,Chromepet,2865,Residential,25,East,IT park / SEZ nearby,31266000,10913
+270,Ambattur,1536,Residential,40,West,Metro within 1 km,14319000,9322
+271,Adyar,3400,Residential,10,South,School / Hospital cluster,60527000,17802
+272,Adyar,3153,Residential,20,South,School / Hospital cluster,58784000,18644
+273,Perungudi,4445,Residential,30,East,Metro within 1 km,78583000,17679
+274,Chromepet,2396,Commercial,30,East,Metro within 1 km,32567000,13592
+275,Porur,653,Residential,35,West,Metro within 1 km,8569000,13123
+276,Nerkundram,1326,Residential,10,North,IT park / SEZ nearby,15890000,11983
+277,Koyambedu,3336,Commercial,10,East,IT park / SEZ nearby,73102000,21913
+278,Avadi,3770,Residential,40,East,School / Hospital cluster,22513000,5972
+279,Koyambedu,2513,Residential,10,West,IT park / SEZ nearby,43645000,17368
+280,T. Nagar,2196,Residential,20,West,Highway access,51347000,23382
+281,Mogappair,2514,Residential,25,East,School / Hospital cluster,36314000,14445
+282,Chromepet,3066,Commercial,10,North,IT park / SEZ nearby,32204000,10504
+283,Guindy,3337,Residential,10,East,Metro within 1 km,51121000,15319
+284,Anna Nagar,1449,Residential,40,West,Highway access,33394000,23046
+285,Poonamallee,2709,Commercial,15,West,Metro within 1 km,23751000,8767
+286,Poonamallee,602,Commercial,40,East,School / Hospital cluster,5532000,9189
+287,Sholinganallur,4669,Commercial,40,North,Metro within 1 km,70986000,15204
+288,Ambattur,1492,Residential,20,East,IT park / SEZ nearby,12588000,8437
+289,Adyar,2630,Residential,35,East,IT park / SEZ nearby,57156000,21732
+290,Anna Nagar,3760,Commercial,10,West,School / Hospital cluster,94971000,25258
+291,Tambaram,2976,Commercial,40,North,Metro within 1 km,30316000,10187
+292,T. Nagar,2533,Residential,40,South,School / Hospital cluster,67763000,26752
+293,Poonamallee,1980,Residential,15,North,Metro within 1 km,14065000,7104
+294,Ambattur,4281,Residential,40,East,Highway access,38952000,9099
+295,Anna Nagar,1890,Commercial,30,East,IT park / SEZ nearby,56250000,29762
+296,Koyambedu,2240,Residential,35,East,School / Hospital cluster,44896000,20043
+297,Virugambakkam,3282,Residential,10,North,Highway access,51163000,15589
+298,Koyambedu,1587,Residential,10,West,Highway access,23088000,14548
+299,Anna Nagar,1818,Residential,15,East,School / Hospital cluster,41476000,22814
+300,Vadapalani,1955,Commercial,20,East,School / Hospital cluster,36349000,18593
+301,Pallavaram,4735,Residential,10,North,Highway access,47524000,10037
+302,Anna Nagar,2160,Commercial,30,South,Metro within 1 km,51935000,24044
+303,Porur,2018,Commercial,10,South,Highway access,24512000,12147
+304,Ambattur,1554,Residential,30,West,School / Hospital cluster,11536000,7423
+305,Vadapalani,1583,Residential,35,West,Highway access,29480000,18623
+306,Avadi,1574,Residential,35,East,Metro within 1 km,12197000,7749
+307,Nerkundram,4733,Commercial,25,North,IT park / SEZ nearby,83900000,17727
+308,Pallavaram,4572,Residential,25,East,IT park / SEZ nearby,50165000,10972
+309,Nerkundram,1513,Residential,30,West,Highway access,21078000,13931
+310,Poonamallee,636,Commercial,20,North,Metro within 1 km,5796000,9113
+311,Porur,3987,Residential,10,North,IT park / SEZ nearby,44914000,11265
+312,Koyambedu,2311,Commercial,40,West,Highway access,48803000,21118
+313,Tambaram,3620,Residential,10,South,Highway access,27734000,7661
+314,Medavakkam,1395,Residential,25,South,Metro within 1 km,11211000,8037
+315,Mogappair,4636,Residential,40,North,School / Hospital cluster,75760000,16342
+316,Velachery,3711,Commercial,30,East,Highway access,59940000,16152
+317,Pallavaram,1924,Residential,40,South,School / Hospital cluster,18719000,9729
+318,Anna Nagar,917,Commercial,10,East,School / Hospital cluster,23334000,25446
+319,Vadapalani,2996,Commercial,10,South,IT park / SEZ nearby,53205000,17759
+320,Perungudi,2762,Residential,20,South,School / Hospital cluster,39293000,14226
+321,Velachery,3345,Commercial,15,East,Metro within 1 km,61505000,18387
+322,Guindy,2191,Residential,40,West,IT park / SEZ nearby,42432000,19366
+323,Perungudi,3711,Residential,25,South,IT park / SEZ nearby,56326000,15178
+324,Virugambakkam,4530,Residential,25,South,IT park / SEZ nearby,72771000,16064
+325,Koyambedu,2596,Commercial,15,East,Highway access,55179000,21255
+326,Porur,1912,Residential,10,West,Highway access,18194000,9516
+327,Ambattur,1885,Residential,20,South,School / Hospital cluster,13825000,7334
+328,Mogappair,2983,Residential,20,South,IT park / SEZ nearby,36543000,12250
+329,Ambattur,3839,Residential,25,West,IT park / SEZ nearby,30400000,7919
+330,Sholinganallur,2739,Residential,20,South,Metro within 1 km,24016000,8768
+331,Chromepet,2304,Commercial,35,West,School / Hospital cluster,28668000,12443
+332,Avadi,962,Commercial,15,West,Metro within 1 km,8150000,8472
+333,Nerkundram,3204,Residential,10,East,School / Hospital cluster,38453000,12002
+334,Nerkundram,2316,Commercial,35,North,School / Hospital cluster,42236000,18237
+335,Chromepet,4338,Residential,15,West,Highway access,46174000,10644
+336,Poonamallee,3069,Commercial,30,East,Highway access,24628000,8025
+337,Virugambakkam,1156,Residential,40,North,Metro within 1 km,18495000,15999
+338,Pallavaram,1425,Residential,25,South,School / Hospital cluster,14382000,10093
+339,Adyar,3408,Residential,20,North,IT park / SEZ nearby,72807000,21364
+340,Avadi,3319,Commercial,30,West,Highway access,23384000,7045
+341,Medavakkam,4108,Residential,20,West,IT park / SEZ nearby,36684000,8930
+342,T. Nagar,4341,Residential,35,West,Metro within 1 km,122447000,28207
+343,Koyambedu,2174,Residential,10,West,Highway access,31975000,14708
+344,Porur,4598,Residential,10,West,Highway access,39336000,8555
+345,Sholinganallur,2729,Residential,10,East,School / Hospital cluster,25719000,9424
+346,Sholinganallur,3003,Residential,20,West,Metro within 1 km,31167000,10379
+347,T. Nagar,3929,Commercial,30,East,School / Hospital cluster,120603000,30696
+348,Velachery,1188,Residential,10,South,Highway access,15053000,12671
+349,Guindy,2612,Commercial,30,West,Metro within 1 km,59168000,22652
+350,Adyar,2147,Residential,20,West,Highway access,44001000,20494
+351,Perungudi,894,Commercial,35,North,Metro within 1 km,18444000,20631
+352,Virugambakkam,2585,Commercial,30,South,Highway access,48021000,18577
+353,Avadi,3717,Residential,35,West,IT park / SEZ nearby,30063000,8088
+354,Anna Nagar,2290,Residential,20,West,IT park / SEZ nearby,44953000,19630
+355,Porur,1736,Residential,20,South,School / Hospital cluster,17257000,9941
+356,Virugambakkam,2664,Residential,25,East,IT park / SEZ nearby,46647000,17510
+357,Mogappair,1607,Commercial,20,West,Highway access,28082000,17475
+358,Perungudi,3114,Residential,20,North,Highway access,44793000,14384
+359,Vadapalani,4126,Residential,15,West,IT park / SEZ nearby,64832000,15713
+360,Pallavaram,1847,Residential,10,North,School / Hospital cluster,18642000,10093
+361,Chromepet,4502,Commercial,25,North,IT park / SEZ nearby,54484000,12102
+362,Poonamallee,2035,Residential,40,West,Metro within 1 km,15761000,7745
+363,Chromepet,1171,Residential,25,West,Metro within 1 km,12980000,11085
+364,T. Nagar,2982,Residential,25,North,Metro within 1 km,76063000,25507
+365,Tambaram,1845,Commercial,40,South,IT park / SEZ nearby,17851000,9675
+366,Sholinganallur,2684,Residential,15,South,IT park / SEZ nearby,26048000,9705
+367,Koyambedu,877,Residential,35,West,IT park / SEZ nearby,17063000,19456
+368,Koyambedu,2487,Residential,20,East,Metro within 1 km,48813000,19627
+369,Avadi,1865,Residential,10,South,School / Hospital cluster,10265000,5504
+370,Nerkundram,1640,Residential,30,West,Highway access,24813000,15130
+371,Mogappair,1517,Commercial,40,South,IT park / SEZ nearby,26326000,17354
+372,Porur,1485,Residential,35,East,School / Hospital cluster,20017000,13479
+373,Perungudi,3352,Residential,40,West,Highway access,50182000,14971
+374,Koyambedu,621,Residential,20,East,Highway access,12439000,20031
+375,Mogappair,3791,Commercial,15,West,Highway access,69905000,18440
+376,Velachery,2953,Residential,40,East,School / Hospital cluster,42245000,14306
+377,T. Nagar,1286,Commercial,20,South,School / Hospital cluster,38109000,29634
+378,Anna Nagar,884,Residential,20,South,Metro within 1 km,20671000,23383
+379,Sholinganallur,4347,Residential,15,East,School / Hospital cluster,51492000,11845
+380,Mogappair,1362,Residential,25,East,School / Hospital cluster,15587000,11444
+381,Chromepet,3028,Residential,25,East,School / Hospital cluster,32587000,10762
+382,T. Nagar,3107,Residential,10,West,Highway access,71780000,23103
+383,Ambattur,628,Residential,10,South,IT park / SEZ nearby,4627000,7368
+384,T. Nagar,1506,Residential,25,West,Metro within 1 km,38351000,25465
+385,Avadi,3704,Commercial,35,South,IT park / SEZ nearby,30923000,8349
+386,Poonamallee,4599,Residential,30,North,IT park / SEZ nearby,38211000,8309
+387,Ambattur,3594,Commercial,20,West,School / Hospital cluster,35217000,9799
+388,Virugambakkam,3106,Residential,30,South,Metro within 1 km,51027000,16429
+389,T. Nagar,4209,Residential,20,South,IT park / SEZ nearby,110378000,26224
+390,Sholinganallur,4153,Residential,25,West,IT park / SEZ nearby,46973000,11311
+391,Mogappair,2053,Residential,10,West,Metro within 1 km,27613000,13450
+392,Mogappair,3956,Residential,35,South,School / Hospital cluster,65002000,16431
+393,Velachery,1115,Residential,10,West,IT park / SEZ nearby,12965000,11628
+394,Guindy,638,Residential,30,East,Highway access,10350000,16223
+395,Koyambedu,3942,Residential,10,West,IT park / SEZ nearby,64797000,16438
+396,T. Nagar,1486,Residential,25,West,Highway access,36469000,24542
+397,Pallavaram,3444,Commercial,35,West,School / Hospital cluster,45046000,13080
+398,T. Nagar,2804,Commercial,30,South,IT park / SEZ nearby,83398000,29743
+399,Guindy,1698,Commercial,35,East,Metro within 1 km,43469000,25600
+400,Nerkundram,2423,Commercial,20,North,Metro within 1 km,47635000,19660
+401,Virugambakkam,3801,Residential,10,North,IT park / SEZ nearby,60944000,16034
+402,Pallavaram,3755,Residential,35,East,School / Hospital cluster,43537000,11594
+403,Chromepet,3693,Commercial,15,East,School / Hospital cluster,43559000,11795
+404,Koyambedu,4130,Residential,10,East,Metro within 1 km,64245000,15556
+405,T. Nagar,4378,Residential,20,South,IT park / SEZ nearby,87755000,20045
+406,Perungudi,3496,Residential,35,North,School / Hospital cluster,52665000,15064
+407,Guindy,4053,Residential,30,East,Metro within 1 km,65278000,16106
+408,Mogappair,4111,Residential,20,South,Highway access,57787000,14057
+409,Mogappair,1588,Commercial,15,North,IT park / SEZ nearby,25837000,16270
+410,Nerkundram,4716,Residential,35,West,Highway access,61726000,13089
+411,Poonamallee,4626,Residential,40,South,Highway access,34634000,7487
+412,Virugambakkam,4779,Commercial,40,North,School / Hospital cluster,93422000,19548
+413,Sholinganallur,2282,Residential,25,South,School / Hospital cluster,23771000,10417
+414,Vadapalani,4563,Residential,10,North,School / Hospital cluster,76055000,16668
+415,Anna Nagar,1533,Residential,30,North,IT park / SEZ nearby,33318000,21734
+416,Koyambedu,4198,Commercial,25,West,Highway access,88853000,21166
+417,Koyambedu,3833,Commercial,35,South,IT park / SEZ nearby,87224000,22756
+418,Chromepet,2580,Residential,40,East,School / Hospital cluster,24503000,9497
+419,Medavakkam,2455,Commercial,40,West,Highway access,29252000,11915
+420,T. Nagar,3656,Residential,40,West,IT park / SEZ nearby,86787000,23738
+421,Sholinganallur,1392,Commercial,35,North,IT park / SEZ nearby,19765000,14199
+422,Anna Nagar,1391,Commercial,40,East,Metro within 1 km,39778000,28597
+423,Koyambedu,2409,Commercial,20,South,IT park / SEZ nearby,43352000,17996
+424,Koyambedu,2855,Residential,35,East,School / Hospital cluster,51376000,17995
+425,Porur,4210,Commercial,30,East,IT park / SEZ nearby,61492000,14606
+426,Pallavaram,2207,Commercial,25,East,Highway access,29401000,13322
+427,Medavakkam,1584,Residential,30,East,IT park / SEZ nearby,15662000,9888
+428,Sholinganallur,4276,Commercial,15,East,Metro within 1 km,53342000,12475
+429,Perungudi,3980,Residential,40,North,Highway access,71926000,18072
+430,Sholinganallur,1119,Commercial,15,North,Highway access,14349000,12823
+431,Ambattur,1190,Residential,10,West,Metro within 1 km,8651000,7270
+432,Nerkundram,1650,Residential,10,North,School / Hospital cluster,17531000,10625
+433,Chromepet,4233,Residential,15,West,Highway access,40164000,9488
+434,Vadapalani,1559,Residential,35,West,School / Hospital cluster,26298000,16869
+435,Anna Nagar,1292,Residential,30,South,Highway access,28352000,21944
+436,Poonamallee,4499,Residential,15,East,Highway access,33973000,7551
+437,Porur,3546,Residential,10,North,School / Hospital cluster,40447000,11406
+438,Pallavaram,1126,Residential,15,South,Highway access,9080000,8064
+439,Nerkundram,3824,Residential,35,North,School / Hospital cluster,56274000,14716
+440,Chromepet,2853,Residential,15,West,Metro within 1 km,28077000,9841
+441,Tambaram,3944,Residential,30,North,School / Hospital cluster,39976000,10136
+442,Velachery,4565,Commercial,25,East,Metro within 1 km,82169000,18000
+443,Guindy,2475,Residential,35,West,Highway access,44684000,18054
+444,Vadapalani,2363,Commercial,10,West,School / Hospital cluster,42542000,18003
+445,Perungudi,1120,Commercial,30,South,Highway access,18820000,16804
+446,Medavakkam,1616,Residential,15,East,School / Hospital cluster,12455000,7707
+447,Guindy,716,Residential,15,West,Metro within 1 km,12980000,18128
+448,Guindy,3033,Commercial,25,East,Metro within 1 km,69943000,23061
+449,Pallavaram,1183,Residential,10,North,School / Hospital cluster,10421000,8809
+450,T. Nagar,994,Residential,10,East,Metro within 1 km,21548000,21678
+451,Tambaram,4388,Residential,20,West,Highway access,32583000,7425
+452,Anna Nagar,3368,Commercial,10,South,Highway access,85123000,25274
+453,Poonamallee,4767,Residential,25,West,IT park / SEZ nearby,38086000,7990
+454,Anna Nagar,4460,Residential,40,East,Metro within 1 km,118566000,26584
+455,Mogappair,873,Commercial,20,East,Highway access,12394000,14197
+456,Guindy,2613,Commercial,20,West,School / Hospital cluster,55656000,21300
+457,Vadapalani,1989,Residential,15,East,Metro within 1 km,30025000,15096
+458,Poonamallee,4166,Residential,15,North,Highway access,28186000,6766
+459,Velachery,765,Commercial,10,West,Metro within 1 km,11900000,15556
+460,T. Nagar,2167,Residential,20,South,School / Hospital cluster,51374000,23707
+461,Sholinganallur,1328,Residential,15,West,Highway access,13654000,10282
+462,Poonamallee,2643,Residential,25,North,IT park / SEZ nearby,21385000,8091
+463,Perungudi,4797,Commercial,15,North,IT park / SEZ nearby,91431000,19060
+464,Anna Nagar,4096,Residential,35,North,Metro within 1 km,88264000,21549
+465,Tambaram,1378,Commercial,35,North,School / Hospital cluster,13675000,9924
+466,Poonamallee,813,Commercial,15,North,Highway access,6587000,8102
+467,Poonamallee,4362,Residential,20,South,School / Hospital cluster,28733000,6587
+468,Virugambakkam,2176,Residential,40,East,Highway access,35443000,16288
+469,Mogappair,3048,Residential,40,North,Metro within 1 km,44422000,14574
+470,Perungudi,3536,Residential,20,North,Highway access,61318000,17341
+471,Chromepet,3717,Residential,30,West,School / Hospital cluster,35790000,9629
+472,Poonamallee,1191,Commercial,40,South,School / Hospital cluster,11629000,9764
+473,Guindy,3320,Residential,35,South,Metro within 1 km,59164000,17820
+474,Sholinganallur,1313,Commercial,25,East,School / Hospital cluster,17423000,13270
+475,Tambaram,1535,Residential,20,South,Highway access,11868000,7732
+476,Chromepet,601,Residential,10,West,Metro within 1 km,5021000,8354
+477,Sholinganallur,3448,Residential,35,West,Highway access,37115000,10764
+478,Tambaram,4644,Residential,25,East,School / Hospital cluster,39936000,8599
+479,Velachery,2549,Residential,25,West,Metro within 1 km,33275000,13054
+480,Ambattur,1517,Residential,20,North,Highway access,11883000,7833
+481,Virugambakkam,3774,Residential,25,North,School / Hospital cluster,50413000,13358
+482,Chromepet,2841,Residential,20,West,School / Hospital cluster,28206000,9928
+483,Avadi,689,Residential,40,East,IT park / SEZ nearby,5214000,7567
+484,Mogappair,2309,Residential,15,South,School / Hospital cluster,30891000,13379
+485,T. Nagar,2769,Residential,35,East,Highway access,86817000,31353
+486,Anna Nagar,3641,Commercial,30,South,Metro within 1 km,105313000,28924
+487,Sholinganallur,705,Residential,15,West,IT park / SEZ nearby,7677000,10889
+488,Virugambakkam,1486,Commercial,35,West,School / Hospital cluster,31087000,20920
+489,Guindy,1027,Residential,20,North,School / Hospital cluster,14043000,13674
+490,Mogappair,2495,Residential,35,South,School / Hospital cluster,36315000,14555
+491,Velachery,916,Residential,40,East,Highway access,11720000,12795
+492,Perungudi,1234,Residential,20,West,IT park / SEZ nearby,15793000,12798
+493,Pallavaram,2525,Residential,15,East,Highway access,23204000,9190
+494,Velachery,2656,Residential,10,North,IT park / SEZ nearby,32859000,12372
+495,Ambattur,3744,Residential,10,South,Metro within 1 km,29807000,7961
+496,T. Nagar,2870,Residential,35,South,Highway access,74954000,26116
+497,Anna Nagar,2039,Residential,10,West,Highway access,40273000,19751
+498,Medavakkam,1152,Commercial,20,South,Metro within 1 km,13052000,11330
+499,Medavakkam,1315,Residential,25,West,IT park / SEZ nearby,13014000,9897
+500,Vadapalani,4511,Residential,20,North,School / Hospital cluster,79089000,17532
+501,Avadi,2313,Residential,25,South,Metro within 1 km,13108000,5667
+502,Sholinganallur,3989,Residential,15,West,School / Hospital cluster,38239000,9586
+503,Tambaram,1707,Residential,30,East,School / Hospital cluster,14103000,8262
+504,Pallavaram,850,Residential,25,West,Metro within 1 km,9005000,10594
+505,Sholinganallur,3030,Residential,10,South,IT park / SEZ nearby,25878000,8541
+506,Poonamallee,2654,Residential,20,North,School / Hospital cluster,18121000,6828
+507,Adyar,1058,Residential,15,South,Metro within 1 km,18790000,17760
+508,Velachery,807,Residential,10,South,Highway access,10004000,12397
+509,Ambattur,1499,Residential,15,West,Highway access,11831000,7893
+510,Perungudi,4061,Residential,30,East,Highway access,56708000,13964
+511,Porur,3985,Residential,40,South,Metro within 1 km,45461000,11408
+512,Pallavaram,621,Commercial,20,East,Highway access,7408000,11929
+513,Tambaram,1009,Residential,35,West,School / Hospital cluster,9140000,9058
+514,Vadapalani,1494,Residential,20,East,Highway access,22895000,15325
+515,Nerkundram,1114,Residential,30,West,Highway access,15516000,13928
+516,T. Nagar,4709,Commercial,20,North,School / Hospital cluster,133606000,28372
+517,T. Nagar,2734,Residential,35,East,Highway access,77759000,28441
+518,Adyar,4195,Residential,25,East,School / Hospital cluster,96997000,23122
+519,Chromepet,3556,Residential,15,North,Highway access,35958000,10112
+520,Porur,2160,Residential,35,East,School / Hospital cluster,23124000,10706
+521,Mogappair,1866,Residential,10,North,Highway access,25159000,13483
+522,Perungudi,2769,Residential,30,South,School / Hospital cluster,40501000,14627
+523,Koyambedu,4238,Commercial,25,West,Metro within 1 km,97679000,23048
+524,Virugambakkam,1349,Residential,10,North,School / Hospital cluster,19237000,14260
+525,Poonamallee,4027,Residential,10,East,Highway access,25149000,6245
+526,Velachery,2527,Commercial,30,North,Highway access,45368000,17953
+527,Perungudi,4404,Residential,25,East,IT park / SEZ nearby,74734000,16970
+528,Guindy,4302,Residential,40,South,School / Hospital cluster,74000000,17201
+529,Guindy,2956,Residential,10,North,Metro within 1 km,56710000,19185
+530,Adyar,2935,Residential,10,South,School / Hospital cluster,54111000,18436
+531,Chromepet,906,Residential,25,West,School / Hospital cluster,8701000,9604
+532,Sholinganallur,4265,Commercial,20,East,Metro within 1 km,56548000,13259
+533,Velachery,2589,Residential,10,East,School / Hospital cluster,31696000,12243
+534,Pallavaram,1261,Residential,15,South,Metro within 1 km,13255000,10511
+535,Chromepet,911,Residential,25,West,Metro within 1 km,9865000,10829
+536,Velachery,3520,Commercial,10,North,School / Hospital cluster,56191000,15963
+537,Anna Nagar,1682,Commercial,30,North,School / Hospital cluster,45341000,26957
+538,Perungudi,3571,Commercial,35,East,Highway access,73787000,20663
+539,Perungudi,1354,Residential,15,South,Highway access,17181000,12689
+540,Vadapalani,4730,Residential,35,South,IT park / SEZ nearby,90229000,19076
+541,Virugambakkam,952,Residential,35,North,IT park / SEZ nearby,15916000,16718
+542,Porur,1502,Residential,10,West,School / Hospital cluster,12865000,8565
+543,Tambaram,4488,Residential,15,West,Metro within 1 km,33218000,7402
+544,Velachery,758,Residential,15,North,IT park / SEZ nearby,9516000,12554
+545,Koyambedu,2577,Residential,20,North,School / Hospital cluster,45346000,17596
+546,Anna Nagar,1556,Residential,35,South,IT park / SEZ nearby,33798000,21721
+547,Perungudi,2671,Residential,15,West,Metro within 1 km,37289000,13961
+548,Poonamallee,1003,Residential,20,North,School / Hospital cluster,7069000,7048
+549,Koyambedu,3379,Residential,25,North,Metro within 1 km,61379000,18165
+550,Adyar,1987,Residential,20,East,School / Hospital cluster,44790000,22542
+551,Adyar,4053,Residential,30,North,IT park / SEZ nearby,99421000,24530
+552,Sholinganallur,1555,Commercial,40,North,Highway access,20881000,13428
+553,Perungudi,2312,Residential,10,West,IT park / SEZ nearby,32491000,14053
+554,Perungudi,1873,Residential,25,South,IT park / SEZ nearby,28286000,15102
+555,Avadi,4411,Residential,40,West,Highway access,29933000,6786
+556,Mogappair,3225,Commercial,40,South,Highway access,59861000,18562
+557,Medavakkam,2982,Residential,25,East,School / Hospital cluster,30806000,10331
+558,T. Nagar,2041,Residential,30,North,School / Hospital cluster,46663000,22863
+559,Guindy,3579,Residential,20,East,Metro within 1 km,69118000,19312
+560,Anna Nagar,2397,Residential,10,South,Metro within 1 km,48936000,20416
+561,Chromepet,4609,Residential,20,West,IT park / SEZ nearby,49205000,10676
+562,Virugambakkam,1994,Residential,15,West,Highway access,29032000,14560
+563,Vadapalani,1869,Commercial,20,East,Metro within 1 km,37306000,19960
+564,Avadi,4314,Residential,25,South,IT park / SEZ nearby,28760000,6667
+565,Tambaram,1129,Commercial,10,East,Highway access,11020000,9761
+566,Poonamallee,4223,Commercial,20,East,School / Hospital cluster,32561000,7710
+567,Ambattur,3558,Residential,10,North,IT park / SEZ nearby,25667000,7214
+568,Avadi,3514,Commercial,10,East,School / Hospital cluster,24193000,6885
+569,Koyambedu,4191,Residential,15,North,Metro within 1 km,75388000,17988
+570,Anna Nagar,2747,Residential,15,North,Metro within 1 km,54568000,19865
+571,Mogappair,3969,Residential,25,West,Highway access,63215000,15927
+572,Medavakkam,1539,Residential,30,North,IT park / SEZ nearby,14722000,9566
+573,Sholinganallur,1125,Residential,40,North,School / Hospital cluster,11998000,10665
+574,Pallavaram,601,Residential,10,West,Highway access,5834000,9707
+575,Mogappair,974,Residential,30,East,Metro within 1 km,15161000,15566
+576,Porur,2940,Residential,40,South,Metro within 1 km,35284000,12001
+577,Adyar,4605,Residential,40,South,IT park / SEZ nearby,105576000,22926
+578,Sholinganallur,3652,Residential,25,South,School / Hospital cluster,37431000,10249
+579,Porur,2965,Residential,40,East,IT park / SEZ nearby,42853000,14453
+580,Guindy,2125,Residential,40,North,School / Hospital cluster,39965000,18807
+581,Porur,2246,Commercial,10,South,School / Hospital cluster,24131000,10744
+582,Vadapalani,613,Residential,10,East,IT park / SEZ nearby,8238000,13439
+583,T. Nagar,2878,Commercial,35,North,Highway access,101979000,35434
+584,Tambaram,3755,Residential,30,West,IT park / SEZ nearby,29961000,7979
+585,Guindy,729,Residential,20,South,IT park / SEZ nearby,12965000,17785
+586,Poonamallee,4414,Residential,15,North,Metro within 1 km,32878000,7449
+587,Tambaram,3816,Residential,20,South,Metro within 1 km,30140000,7898
+588,Koyambedu,3538,Residential,30,South,IT park / SEZ nearby,61586000,17407
+589,Virugambakkam,4528,Commercial,15,South,IT park / SEZ nearby,94848000,20947
+590,Perungudi,2640,Residential,20,North,Metro within 1 km,35393000,13406
+591,Mogappair,627,Commercial,35,East,School / Hospital cluster,10634000,16960
+592,Perungudi,2713,Commercial,15,North,IT park / SEZ nearby,51414000,18951
+593,Ambattur,1852,Commercial,10,South,Highway access,14297000,7720
+594,Anna Nagar,2646,Commercial,20,North,Highway access,76916000,29069
+595,Adyar,4623,Residential,15,West,Highway access,102944000,22268
+596,Vadapalani,3974,Residential,35,East,IT park / SEZ nearby,77793000,19575
+597,Chromepet,4066,Residential,40,North,School / Hospital cluster,42049000,10342
+598,T. Nagar,3681,Residential,15,West,School / Hospital cluster,77591000,21079
+599,Avadi,4378,Residential,15,East,Metro within 1 km,31597000,7217
+600,Nerkundram,1229,Residential,35,West,IT park / SEZ nearby,20822000,16942
+601,Pallavaram,869,Residential,40,East,School / Hospital cluster,9091000,10461
+602,Vadapalani,3239,Residential,20,North,IT park / SEZ nearby,48323000,14919
+603,Perungudi,2593,Residential,25,West,Metro within 1 km,40654000,15678
+604,T. Nagar,3491,Residential,20,South,Metro within 1 km,90465000,25914
+605,Koyambedu,4032,Residential,40,West,Metro within 1 km,73009000,18107
+606,Koyambedu,1880,Commercial,30,East,Highway access,38747000,20610
+607,Vadapalani,2960,Residential,35,North,IT park / SEZ nearby,52305000,17671
+608,Avadi,1175,Residential,20,East,Metro within 1 km,7375000,6277
+609,Poonamallee,1907,Residential,15,West,IT park / SEZ nearby,12817000,6721
+610,Medavakkam,3792,Residential,35,West,Highway access,35351000,9323
+611,Poonamallee,3778,Residential,10,South,Highway access,21517000,5695
+612,Perungudi,3334,Residential,40,North,Metro within 1 km,55805000,16738
+613,Koyambedu,2812,Residential,20,North,Metro within 1 km,50182000,17846
+614,Nerkundram,2952,Residential,35,West,School / Hospital cluster,39658000,13434
+615,Tambaram,4168,Residential,20,North,IT park / SEZ nearby,35477000,8512
+616,Anna Nagar,2255,Residential,35,South,Metro within 1 km,46983000,20835
+617,Koyambedu,2179,Residential,15,East,School / Hospital cluster,38061000,17467
+618,Mogappair,2803,Residential,10,North,IT park / SEZ nearby,35978000,12836
+619,Adyar,1990,Residential,10,West,Metro within 1 km,39317000,19757
+620,Poonamallee,2342,Commercial,30,East,School / Hospital cluster,20653000,8819
+621,T. Nagar,2525,Residential,35,East,School / Hospital cluster,71796000,28434
+622,T. Nagar,1219,Residential,20,South,IT park / SEZ nearby,28393000,23292
+623,Adyar,1874,Residential,10,West,School / Hospital cluster,37113000,19804
+624,Anna Nagar,1556,Residential,40,North,IT park / SEZ nearby,36476000,23442
+625,T. Nagar,2539,Residential,10,West,IT park / SEZ nearby,55758000,21961
+626,T. Nagar,4553,Residential,25,East,IT park / SEZ nearby,121040000,26585
+627,Pallavaram,2981,Commercial,25,West,Highway access,37836000,12692
+628,Pallavaram,1568,Residential,10,North,School / Hospital cluster,14580000,9298
+629,Chromepet,1916,Residential,35,North,IT park / SEZ nearby,20912000,10914
+630,Poonamallee,1643,Residential,30,South,Metro within 1 km,10487000,6383
+631,Ambattur,881,Residential,10,North,Highway access,6794000,7712
+632,Tambaram,3444,Residential,15,North,Highway access,26475000,7687
+633,Ambattur,1658,Residential,20,West,School / Hospital cluster,11776000,7103
+634,Koyambedu,3132,Commercial,30,West,IT park / SEZ nearby,61901000,19764
+635,Chromepet,4428,Residential,15,East,School / Hospital cluster,44144000,9969
+636,Perungudi,1608,Residential,30,South,Highway access,24760000,15398
+637,Perungudi,1829,Commercial,15,West,IT park / SEZ nearby,28846000,15771
+638,Guindy,1635,Residential,20,North,Metro within 1 km,33819000,20684
+639,Koyambedu,875,Commercial,20,East,IT park / SEZ nearby,19550000,22343
+640,Poonamallee,3340,Residential,25,West,Highway access,21091000,6315
+641,Porur,2889,Commercial,35,South,Metro within 1 km,42070000,14562
+642,Nerkundram,1839,Residential,15,South,IT park / SEZ nearby,21663000,11780
+643,Porur,725,Commercial,25,East,Metro within 1 km,11200000,15448
+644,Velachery,4665,Commercial,15,East,Metro within 1 km,74585000,15988
+645,Nerkundram,4468,Residential,25,East,Highway access,56415000,12626
+646,Anna Nagar,1808,Commercial,20,East,Metro within 1 km,48254000,26689
+647,Vadapalani,3849,Residential,30,East,School / Hospital cluster,73807000,19176
+648,Sholinganallur,1518,Residential,40,North,Highway access,16705000,11005
+649,Koyambedu,4523,Residential,25,North,School / Hospital cluster,84961000,18784
+650,Sholinganallur,2569,Residential,15,West,Metro within 1 km,27865000,10847
+651,T. Nagar,3393,Residential,15,South,School / Hospital cluster,69206000,20397
+652,Poonamallee,1491,Residential,40,North,IT park / SEZ nearby,10537000,7067
+653,Mogappair,2633,Residential,35,North,Metro within 1 km,41353000,15706
+654,Avadi,1964,Commercial,20,North,IT park / SEZ nearby,14530000,7398
+655,Avadi,728,Commercial,15,West,School / Hospital cluster,5821000,7996
+656,T. Nagar,1614,Residential,10,East,IT park / SEZ nearby,33700000,20880
+657,Ambattur,2399,Residential,30,West,Metro within 1 km,18921000,7887
+658,Nerkundram,2118,Residential,25,South,IT park / SEZ nearby,28844000,13619
+659,Medavakkam,4781,Residential,35,South,School / Hospital cluster,44300000,9266
+660,Chromepet,1798,Residential,40,South,School / Hospital cluster,13924000,7744
+661,Velachery,4473,Residential,30,South,School / Hospital cluster,68097000,15224
+662,Adyar,3074,Residential,20,North,Metro within 1 km,61604000,20040
+663,Nerkundram,4085,Commercial,35,North,School / Hospital cluster,74296000,18188
+664,Adyar,4649,Residential,25,West,Metro within 1 km,94740000,20379
+665,Vadapalani,4319,Residential,25,East,IT park / SEZ nearby,74406000,17228
+666,Nerkundram,902,Residential,40,South,School / Hospital cluster,10457000,11593
+667,Vadapalani,4552,Residential,10,West,IT park / SEZ nearby,68543000,15058
+668,Avadi,1586,Residential,40,North,Highway access,10310000,6501
+669,Chromepet,2463,Residential,20,North,IT park / SEZ nearby,24429000,9918
+670,Nerkundram,3672,Residential,35,East,Highway access,53088000,14458
+671,Virugambakkam,3724,Residential,35,East,IT park / SEZ nearby,59109000,15872
+672,Adyar,1927,Commercial,15,East,Metro within 1 km,48066000,24943
+673,Koyambedu,3008,Commercial,10,West,IT park / SEZ nearby,64530000,21453
+674,Avadi,4273,Residential,10,North,Metro within 1 km,29682000,6946
+675,Pallavaram,3891,Residential,35,North,Metro within 1 km,45579000,11714
+676,Chromepet,4633,Residential,35,East,School / Hospital cluster,53210000,11485
+677,Poonamallee,1303,Residential,30,South,Metro within 1 km,10522000,8075
+678,T. Nagar,1174,Residential,30,East,Highway access,30609000,26072
+679,Guindy,3832,Residential,30,West,School / Hospital cluster,72774000,18991
+680,Pallavaram,3232,Residential,10,East,School / Hospital cluster,26213000,8110
+681,Poonamallee,4428,Residential,15,East,IT park / SEZ nearby,29824000,6735
+682,Pallavaram,3830,Residential,25,West,Metro within 1 km,40103000,10471
+683,Poonamallee,1088,Commercial,30,East,Metro within 1 km,9074000,8340
+684,Virugambakkam,1947,Commercial,15,North,Highway access,33508000,17210
+685,T. Nagar,4281,Commercial,40,South,IT park / SEZ nearby,126157000,29469
+686,Nerkundram,3773,Residential,20,East,IT park / SEZ nearby,47020000,12462
+687,Adyar,2267,Commercial,30,West,School / Hospital cluster,52608000,23206
+688,Nerkundram,2237,Residential,40,South,School / Hospital cluster,30894000,13810
+689,Perungudi,4714,Commercial,25,West,School / Hospital cluster,94982000,20149
+690,Medavakkam,4153,Residential,20,South,Highway access,39739000,9569
+691,Medavakkam,1600,Commercial,20,South,Highway access,17491000,10932
+692,Mogappair,1450,Residential,25,East,School / Hospital cluster,17931000,12366
+693,Medavakkam,1988,Commercial,30,North,IT park / SEZ nearby,23410000,11776
+694,Chromepet,4312,Commercial,10,East,Highway access,48965000,11356
+695,Avadi,1967,Residential,25,West,IT park / SEZ nearby,13044000,6631
+696,Mogappair,1421,Residential,25,West,IT park / SEZ nearby,19416000,13664
+697,Medavakkam,1054,Commercial,25,South,Metro within 1 km,13215000,12538
+698,Mogappair,2224,Residential,20,South,School / Hospital cluster,28851000,12973
+699,Porur,3372,Commercial,15,North,Metro within 1 km,49768000,14759
+700,Guindy,4326,Residential,40,East,School / Hospital cluster,73280000,16939
+701,Porur,3747,Residential,10,West,School / Hospital cluster,38929000,10389
+702,Guindy,4689,Residential,30,South,IT park / SEZ nearby,95005000,20261
+703,Anna Nagar,2790,Residential,30,North,School / Hospital cluster,65466000,23465
+704,Anna Nagar,1516,Commercial,40,West,IT park / SEZ nearby,35547000,23448
+705,Vadapalani,4586,Residential,15,South,IT park / SEZ nearby,74326000,16207
+706,Chromepet,3475,Residential,25,West,School / Hospital cluster,38804000,11167
+707,Chromepet,2040,Residential,10,North,IT park / SEZ nearby,18714000,9174
+708,T. Nagar,1335,Residential,30,North,IT park / SEZ nearby,34566000,25892
+709,Vadapalani,4168,Commercial,40,West,IT park / SEZ nearby,103757000,24894
+710,Pallavaram,3938,Commercial,35,East,Highway access,51546000,13089
+711,Adyar,3615,Residential,40,West,IT park / SEZ nearby,87234000,24131
+712,Koyambedu,3489,Commercial,30,South,Highway access,75174000,21546
+713,T. Nagar,1561,Commercial,25,East,Highway access,49316000,31593
+714,Tambaram,3589,Residential,35,South,IT park / SEZ nearby,32032000,8925
+715,Sholinganallur,4448,Commercial,15,West,IT park / SEZ nearby,54265000,12200
+716,Ambattur,1626,Residential,10,East,Highway access,11830000,7276
+717,Nerkundram,4465,Residential,15,South,Highway access,54483000,12202
+718,Poonamallee,3463,Commercial,15,West,IT park / SEZ nearby,25394000,7333
+719,Ambattur,3101,Residential,40,West,IT park / SEZ nearby,29810000,9613
+720,Perungudi,2547,Commercial,10,East,School / Hospital cluster,40916000,16064
+721,Tambaram,1777,Commercial,10,West,Highway access,16856000,9486
+722,Avadi,611,Residential,30,North,Highway access,4390000,7185
+723,Avadi,3964,Commercial,30,South,School / Hospital cluster,30144000,7604
+724,Medavakkam,3622,Residential,10,South,Highway access,27267000,7528
+725,Mogappair,3971,Residential,35,West,Metro within 1 km,60813000,15314
+726,Poonamallee,3430,Residential,20,West,Highway access,22272000,6493
+727,Guindy,642,Commercial,30,North,School / Hospital cluster,11672000,18181
+728,Koyambedu,1543,Residential,20,East,Metro within 1 km,26620000,17252
+729,Porur,2990,Residential,40,West,IT park / SEZ nearby,37293000,12473
+730,Poonamallee,3145,Residential,35,West,School / Hospital cluster,21752000,6916
+731,Anna Nagar,3011,Commercial,10,West,School / Hospital cluster,67012000,22256
+732,Virugambakkam,1604,Residential,35,West,IT park / SEZ nearby,24051000,14994
+733,Avadi,620,Residential,30,South,School / Hospital cluster,3778000,6094
+734,Avadi,1006,Residential,15,West,Highway access,6934000,6893
+735,Ambattur,1614,Residential,40,South,IT park / SEZ nearby,14907000,9236
+736,Ambattur,2438,Commercial,10,West,School / Hospital cluster,22070000,9053
+737,Nerkundram,3788,Residential,25,East,IT park / SEZ nearby,57695000,15231
+738,Perungudi,1314,Residential,40,North,IT park / SEZ nearby,20485000,15590
+739,Ambattur,4746,Commercial,20,East,IT park / SEZ nearby,42413000,8937
+740,Chromepet,4454,Residential,35,West,Metro within 1 km,48013000,10780
+741,Velachery,740,Commercial,10,West,School / Hospital cluster,9483000,12815
+742,Anna Nagar,1563,Residential,40,West,Metro within 1 km,37550000,24024
+743,Avadi,972,Commercial,35,East,School / Hospital cluster,8546000,8792
+744,Ambattur,4235,Residential,10,West,Highway access,36574000,8636
+745,Medavakkam,3141,Residential,30,East,Highway access,30956000,9855
+746,Avadi,4210,Commercial,40,South,Highway access,29861000,7093
+747,Perungudi,2292,Commercial,30,North,School / Hospital cluster,40650000,17736
+748,Vadapalani,705,Commercial,40,North,IT park / SEZ nearby,15414000,21864
+749,Adyar,2281,Residential,30,East,IT park / SEZ nearby,53198000,23322
+750,Anna Nagar,4697,Commercial,35,South,Metro within 1 km,137172000,29204
+751,Chromepet,4616,Commercial,25,East,Metro within 1 km,61465000,13316
+752,Avadi,3236,Residential,40,South,Highway access,20531000,6345
+753,T. Nagar,2737,Commercial,40,West,Metro within 1 km,85683000,31305
+754,Pallavaram,4016,Commercial,30,South,School / Hospital cluster,48856000,12165
+755,Velachery,4130,Residential,10,South,School / Hospital cluster,41636000,10081
+756,Poonamallee,1886,Residential,40,South,Metro within 1 km,13597000,7209
+757,Velachery,3779,Residential,30,North,Metro within 1 km,58085000,15370
+758,Sholinganallur,4254,Residential,15,South,Metro within 1 km,50399000,11847
+759,Poonamallee,2959,Residential,30,West,Metro within 1 km,21000000,7097
+760,Perungudi,1044,Residential,35,West,Highway access,16994000,16278
+761,Virugambakkam,635,Residential,25,West,Highway access,10967000,17271
+762,Guindy,2075,Residential,15,South,Metro within 1 km,35455000,17087
+763,Pallavaram,4557,Residential,35,East,School / Hospital cluster,47718000,10471
+764,Anna Nagar,2398,Commercial,35,East,Highway access,68449000,28544
+765,Tambaram,2445,Commercial,35,West,School / Hospital cluster,24467000,10007
+766,Perungudi,2008,Residential,10,North,IT park / SEZ nearby,29626000,14754
+767,Vadapalani,2308,Commercial,35,East,School / Hospital cluster,47063000,20391
+768,Avadi,3538,Residential,10,South,Metro within 1 km,23465000,6632
+769,Guindy,1900,Residential,35,East,IT park / SEZ nearby,35521000,18695
+770,Avadi,1843,Residential,20,West,Highway access,10213000,5542
+771,Nerkundram,4576,Residential,15,North,Highway access,65273000,14264
+772,Avadi,3697,Commercial,20,East,IT park / SEZ nearby,32298000,8736
+773,Porur,609,Residential,35,East,School / Hospital cluster,7484000,12289
+774,Porur,3025,Residential,15,West,Highway access,35387000,11698
+775,Poonamallee,2260,Residential,15,North,Metro within 1 km,18601000,8231
+776,Sholinganallur,3231,Residential,40,North,IT park / SEZ nearby,41211000,12755
+777,Chromepet,1672,Residential,25,West,Metro within 1 km,17038000,10190
+778,Pallavaram,3825,Residential,20,South,IT park / SEZ nearby,35994000,9410
+779,Tambaram,1916,Residential,25,East,Highway access,17473000,9120
+780,T. Nagar,4745,Commercial,15,South,School / Hospital cluster,141901000,29905
+781,Adyar,4283,Commercial,10,East,IT park / SEZ nearby,108694000,25378
+782,Virugambakkam,3873,Residential,15,East,IT park / SEZ nearby,61967000,16000
+783,Nerkundram,745,Commercial,25,South,Metro within 1 km,11815000,15859
+784,Perungudi,3640,Residential,20,West,Highway access,51436000,14131
+785,Adyar,2062,Residential,35,West,Metro within 1 km,45653000,22140
+786,T. Nagar,2184,Residential,40,East,Highway access,55412000,25372
+787,Koyambedu,1082,Residential,40,West,Metro within 1 km,20540000,18983
+788,Adyar,3779,Commercial,40,East,IT park / SEZ nearby,102471000,27116
+789,Adyar,1849,Residential,35,West,Metro within 1 km,42335000,22896
+790,Mogappair,1230,Residential,40,East,School / Hospital cluster,15223000,12376
+791,Guindy,1261,Residential,20,West,Highway access,20596000,16333
+792,Medavakkam,4103,Residential,35,North,Highway access,45793000,11161
+793,Tambaram,3452,Commercial,40,South,IT park / SEZ nearby,33454000,9691
+794,Anna Nagar,3066,Residential,35,North,Highway access,77240000,25192
+795,Chromepet,1587,Residential,25,South,School / Hospital cluster,14030000,8841
+796,Porur,2146,Residential,20,South,Metro within 1 km,25806000,12025
+797,T. Nagar,1249,Residential,30,East,IT park / SEZ nearby,31132000,24926
+798,Guindy,1568,Residential,10,South,School / Hospital cluster,23543000,15015
+799,Adyar,3237,Residential,40,North,Highway access,74460000,23003
+800,Nerkundram,1700,Residential,10,North,Highway access,18746000,11027
+801,Virugambakkam,1040,Residential,35,West,School / Hospital cluster,17680000,17000
+802,Medavakkam,1369,Commercial,10,North,Metro within 1 km,15874000,11595
+803,Guindy,1943,Commercial,20,West,Metro within 1 km,40652000,20922
+804,Avadi,4329,Residential,20,South,IT park / SEZ nearby,28518000,6588
+805,Adyar,4506,Residential,15,North,Highway access,102353000,22715
+806,Poonamallee,2177,Residential,40,South,School / Hospital cluster,15178000,6972
+807,Adyar,4608,Commercial,15,North,Metro within 1 km,113003000,24523
+808,Chromepet,3951,Residential,10,North,IT park / SEZ nearby,42215000,10685
+809,Nerkundram,2949,Residential,30,West,Highway access,38692000,13120
+810,Avadi,4202,Residential,15,South,Highway access,24910000,5928
+811,Medavakkam,1841,Residential,15,North,IT park / SEZ nearby,19312000,10490
+812,Porur,1725,Residential,20,East,IT park / SEZ nearby,21232000,12308
+813,Chromepet,3201,Residential,30,South,Metro within 1 km,33256000,10389
+814,Perungudi,1790,Commercial,35,South,School / Hospital cluster,28960000,16179
+815,Sholinganallur,4731,Residential,10,South,Highway access,47884000,10121
+816,T. Nagar,672,Residential,15,West,School / Hospital cluster,18437000,27436
+817,Adyar,2514,Residential,30,East,Highway access,58597000,23308
+818,Guindy,3072,Residential,40,South,Highway access,59662000,19421
+819,Chromepet,3646,Residential,30,North,School / Hospital cluster,39219000,10757
+820,Virugambakkam,1307,Residential,10,North,IT park / SEZ nearby,18581000,14217
+821,Koyambedu,2404,Residential,30,West,Metro within 1 km,42502000,17680
+822,Virugambakkam,4313,Commercial,30,North,Highway access,84031000,19483
+823,Poonamallee,3164,Residential,30,South,IT park / SEZ nearby,21382000,6758
+824,Sholinganallur,3075,Residential,40,North,Highway access,34211000,11126
+825,Avadi,4210,Commercial,15,South,Metro within 1 km,31677000,7524
+826,Koyambedu,3423,Residential,10,North,Highway access,55136000,16108
+827,Ambattur,2335,Residential,40,East,Metro within 1 km,21055000,9017
+828,Adyar,2185,Residential,30,West,Metro within 1 km,48269000,22091
+829,T. Nagar,666,Residential,30,West,Highway access,15981000,23995
+830,Medavakkam,3661,Commercial,15,East,Highway access,42319000,11559
+831,Guindy,3028,Residential,10,East,Metro within 1 km,59551000,19667
+832,Perungudi,4753,Commercial,20,West,IT park / SEZ nearby,84841000,17850
+833,Medavakkam,941,Commercial,40,East,School / Hospital cluster,12836000,13641
+834,Anna Nagar,3374,Residential,15,South,Metro within 1 km,76147000,22569
+835,Koyambedu,3417,Commercial,10,North,Highway access,65019000,19028
+836,Adyar,3261,Residential,40,West,Highway access,79901000,24502
+837,Vadapalani,1832,Commercial,30,East,IT park / SEZ nearby,38806000,21182
+838,Pallavaram,4474,Residential,10,South,School / Hospital cluster,32364000,7234
+839,T. Nagar,3001,Residential,10,West,Metro within 1 km,68960000,22979
+840,Pallavaram,2094,Residential,35,East,Metro within 1 km,22887000,10930
+841,Sholinganallur,1261,Residential,10,West,School / Hospital cluster,12836000,10179
+842,Nerkundram,4483,Residential,20,East,Metro within 1 km,60010000,13386
+843,Perungudi,4219,Residential,10,West,School / Hospital cluster,54225000,12853
+844,Porur,2468,Residential,20,South,Highway access,29758000,12058
+845,Nerkundram,2934,Residential,30,South,School / Hospital cluster,39270000,13384
+846,Virugambakkam,3974,Residential,20,North,Metro within 1 km,64978000,16351
+847,Koyambedu,1616,Residential,40,West,School / Hospital cluster,27070000,16751
+848,T. Nagar,807,Commercial,30,North,IT park / SEZ nearby,24928000,30890
+849,Tambaram,3265,Commercial,30,West,Highway access,32319000,9899
+850,Poonamallee,3093,Commercial,20,East,Highway access,24751000,8002
+851,Tambaram,1232,Residential,15,East,School / Hospital cluster,9188000,7458
+852,Medavakkam,2702,Residential,25,North,Metro within 1 km,25391000,9397
+853,Avadi,3559,Residential,10,West,IT park / SEZ nearby,19637000,5518
+854,Adyar,3683,Commercial,35,North,Highway access,109053000,29610
+855,Anna Nagar,2531,Residential,25,South,Highway access,58358000,23057
+856,Poonamallee,4319,Residential,10,North,Metro within 1 km,31873000,7380
+857,T. Nagar,3162,Residential,10,North,Metro within 1 km,75065000,23740
+858,Sholinganallur,2279,Commercial,30,East,IT park / SEZ nearby,29793000,13073
+859,Vadapalani,836,Residential,10,North,School / Hospital cluster,12311000,14726
+860,Ambattur,2140,Residential,35,West,Metro within 1 km,20333000,9501
+861,Medavakkam,4543,Residential,10,East,School / Hospital cluster,34579000,7611
+862,Tambaram,963,Residential,20,North,IT park / SEZ nearby,7468000,7755
+863,Nerkundram,2968,Residential,25,South,School / Hospital cluster,36034000,12141
+864,Sholinganallur,885,Residential,20,North,Highway access,9919000,11208
+865,Anna Nagar,748,Residential,35,North,School / Hospital cluster,16492000,22048
+866,Anna Nagar,4637,Commercial,10,North,IT park / SEZ nearby,105177000,22682
+867,Koyambedu,2366,Residential,40,East,IT park / SEZ nearby,46627000,19707
+868,Porur,1612,Commercial,35,West,IT park / SEZ nearby,23105000,14333
+869,Porur,3431,Commercial,30,South,School / Hospital cluster,44925000,13094
+870,Medavakkam,3107,Residential,20,North,Highway access,27600000,8883
+871,Tambaram,2123,Residential,20,West,Metro within 1 km,16323000,7689
+872,T. Nagar,3385,Residential,15,West,Highway access,85257000,25187
+873,Ambattur,3156,Commercial,10,East,School / Hospital cluster,29107000,9223
+874,Anna Nagar,4325,Residential,30,South,School / Hospital cluster,93391000,21593
+875,T. Nagar,2201,Residential,40,East,Metro within 1 km,55665000,25291
+876,T. Nagar,3008,Residential,20,West,School / Hospital cluster,69327000,23048
+877,Chromepet,940,Residential,20,West,IT park / SEZ nearby,9111000,9693
+878,Ambattur,3417,Residential,30,West,IT park / SEZ nearby,29481000,8628
+879,Guindy,3096,Residential,35,East,IT park / SEZ nearby,63438000,20490
+880,Perungudi,2325,Commercial,35,South,IT park / SEZ nearby,39502000,16990
+881,Pallavaram,2289,Residential,10,North,IT park / SEZ nearby,17475000,7634
+882,Vadapalani,3867,Residential,15,East,School / Hospital cluster,74501000,19266
+883,Porur,861,Residential,20,West,Metro within 1 km,8831000,10257
+884,Porur,2042,Residential,15,East,Metro within 1 km,20964000,10266
+885,Velachery,1005,Residential,35,West,IT park / SEZ nearby,14207000,14136
+886,Porur,2790,Commercial,35,North,School / Hospital cluster,36224000,12984
+887,Ambattur,843,Residential,25,North,Highway access,6505000,7716
+888,Chromepet,4707,Residential,40,South,Highway access,51533000,10948
+889,Adyar,1160,Residential,10,West,School / Hospital cluster,23841000,20553
+890,Koyambedu,4737,Residential,25,South,IT park / SEZ nearby,88057000,18589
+891,Avadi,3325,Residential,40,South,Metro within 1 km,22238000,6688
+892,Koyambedu,1193,Residential,25,North,School / Hospital cluster,20635000,17297
+893,Poonamallee,2426,Commercial,25,East,Highway access,18315000,7549
+894,Koyambedu,3829,Residential,10,East,Highway access,61658000,16103
+895,Avadi,3887,Residential,10,South,Highway access,21646000,5569
+896,Nerkundram,4673,Residential,30,North,IT park / SEZ nearby,68738000,14710
+897,Ambattur,733,Residential,15,West,Highway access,6434000,8778
+898,Porur,3738,Residential,15,East,School / Hospital cluster,37333000,9987
+899,Porur,4519,Residential,30,South,School / Hospital cluster,50680000,11215
+900,Chromepet,672,Residential,30,East,Highway access,5821000,8662
+901,Velachery,3578,Residential,35,East,School / Hospital cluster,50190000,14027
+902,Chromepet,2585,Residential,40,West,Highway access,25147000,9728
+903,Adyar,1392,Residential,25,North,Highway access,26319000,18907
+904,Adyar,694,Residential,30,West,Metro within 1 km,15730000,22666
+905,Anna Nagar,1733,Residential,20,North,IT park / SEZ nearby,39123000,22575
+906,Velachery,837,Commercial,15,East,IT park / SEZ nearby,14214000,16982
+907,Chromepet,3546,Residential,30,South,Metro within 1 km,34877000,9836
+908,Porur,3130,Residential,20,West,Metro within 1 km,36633000,11704
+909,Pallavaram,2560,Residential,20,North,IT park / SEZ nearby,28755000,11232
+910,Virugambakkam,1648,Commercial,20,East,Highway access,30810000,18695
+911,Avadi,3129,Commercial,35,North,Highway access,27832000,8895
+912,Avadi,3564,Residential,35,North,IT park / SEZ nearby,24350000,6832
+913,Koyambedu,1563,Commercial,20,North,Highway access,33845000,21654
+914,Virugambakkam,1136,Residential,40,East,Metro within 1 km,18992000,16718
+915,Velachery,4279,Residential,35,South,Highway access,51896000,12128
+916,Guindy,4787,Commercial,25,South,Highway access,105293000,21996
+917,Adyar,4324,Commercial,20,South,School / Hospital cluster,100058000,23140
+918,Koyambedu,1142,Residential,25,North,School / Hospital cluster,17400000,15236
+919,T. Nagar,1445,Residential,25,East,School / Hospital cluster,36115000,24993
+920,Koyambedu,4203,Residential,20,North,Highway access,69824000,16613
+921,Guindy,3636,Residential,15,South,IT park / SEZ nearby,79214000,21786
+922,Nerkundram,3094,Commercial,40,South,Metro within 1 km,47630000,15394
+923,Pallavaram,3319,Residential,20,East,Highway access,30345000,9143
+924,T. Nagar,2484,Residential,20,North,IT park / SEZ nearby,65510000,26373
+925,Pallavaram,4738,Residential,35,West,Highway access,50354000,10628
+926,Koyambedu,3801,Residential,20,West,Metro within 1 km,72061000,18958
+927,Adyar,3310,Residential,15,South,Highway access,68317000,20640
+928,Perungudi,2553,Residential,35,East,Metro within 1 km,40264000,15771
+929,Avadi,4450,Commercial,10,North,Highway access,29238000,6570
+930,Guindy,1289,Commercial,10,North,Metro within 1 km,28465000,22083
+931,Perungudi,2550,Residential,25,South,Highway access,32977000,12932
+932,Virugambakkam,1056,Commercial,40,South,Metro within 1 km,21667000,20518
+933,Avadi,2730,Commercial,25,North,School / Hospital cluster,22814000,8357
+934,Porur,4576,Commercial,15,North,Highway access,64913000,14186
+935,T. Nagar,1779,Residential,30,South,Highway access,41330000,23232
+936,Avadi,4165,Residential,40,North,IT park / SEZ nearby,27879000,6694
+937,Guindy,1482,Residential,10,West,IT park / SEZ nearby,24980000,16856
+938,Sholinganallur,999,Residential,25,South,Metro within 1 km,8049000,8057
+939,Perungudi,1208,Residential,10,North,Highway access,16840000,13940
+940,Nerkundram,2238,Residential,15,South,Metro within 1 km,29550000,13204
+941,Chromepet,2748,Residential,15,East,School / Hospital cluster,26450000,9625
+942,Chromepet,1982,Commercial,30,South,IT park / SEZ nearby,23807000,12012
+943,Guindy,2003,Residential,30,South,Metro within 1 km,32805000,16378
+944,Guindy,1419,Residential,35,East,Metro within 1 km,23366000,16467
+945,Medavakkam,3892,Commercial,40,West,IT park / SEZ nearby,49144000,12627
+946,T. Nagar,1419,Commercial,15,North,Highway access,44760000,31543
+947,Virugambakkam,1019,Commercial,25,East,Metro within 1 km,17681000,17351
+948,Medavakkam,3902,Commercial,10,South,IT park / SEZ nearby,36832000,9439
+949,Pallavaram,2108,Residential,20,North,Highway access,21789000,10336
+950,Porur,1367,Commercial,30,East,School / Hospital cluster,19741000,14441
+951,Adyar,2644,Residential,20,North,IT park / SEZ nearby,68741000,25999
+952,Adyar,2739,Residential,25,North,Metro within 1 km,66692000,24349
+953,Porur,3629,Residential,30,East,School / Hospital cluster,46737000,12879
+954,Avadi,2149,Residential,20,North,Highway access,12834000,5972
+955,Ambattur,2364,Residential,40,West,Highway access,20980000,8875
+956,Medavakkam,3245,Residential,25,East,IT park / SEZ nearby,36107000,11127
+957,Sholinganallur,4316,Commercial,10,West,IT park / SEZ nearby,50451000,11689
+958,Perungudi,2893,Residential,40,South,IT park / SEZ nearby,43987000,15205
+959,Porur,3308,Residential,25,North,Highway access,40692000,12301
+960,Vadapalani,1500,Commercial,35,South,School / Hospital cluster,28723000,19149
+961,Koyambedu,3684,Residential,30,South,Highway access,65648000,17820
+962,Avadi,2609,Residential,15,North,Metro within 1 km,17573000,6736
+963,Porur,841,Residential,10,East,Highway access,9930000,11807
+964,Medavakkam,2985,Residential,40,North,Metro within 1 km,30956000,10371
+965,Sholinganallur,1271,Residential,40,South,School / Hospital cluster,13871000,10913
+966,Sholinganallur,763,Commercial,20,South,IT park / SEZ nearby,8900000,11664
+967,Guindy,1064,Residential,30,East,IT park / SEZ nearby,20923000,19664
+968,Mogappair,3642,Residential,15,North,Highway access,50493000,13864
+969,Guindy,3042,Commercial,25,South,IT park / SEZ nearby,69339000,22794
+970,T. Nagar,2955,Residential,15,West,School / Hospital cluster,72690000,24599
+971,T. Nagar,3157,Residential,30,South,IT park / SEZ nearby,71785000,22738
+972,Porur,1145,Residential,30,South,Highway access,13901000,12141
+973,Pallavaram,4435,Residential,35,East,School / Hospital cluster,47780000,10773
+974,Poonamallee,1193,Residential,35,West,Metro within 1 km,8584000,7195
+975,Tambaram,4404,Residential,15,South,Highway access,33060000,7507
+976,Chromepet,2059,Residential,25,South,Metro within 1 km,21096000,10246
+977,Ambattur,4093,Commercial,15,West,School / Hospital cluster,38815000,9483
+978,Porur,3201,Residential,30,North,Highway access,39983000,12491
+979,Tambaram,3044,Residential,30,North,Highway access,26592000,8736
+980,Medavakkam,3272,Residential,20,South,School / Hospital cluster,29932000,9148
+981,Koyambedu,4800,Residential,35,South,IT park / SEZ nearby,109757000,22866
+982,Ambattur,616,Residential,20,North,Highway access,4867000,7901
+983,T. Nagar,3791,Residential,10,East,Highway access,83535000,22035
+984,Ambattur,992,Commercial,30,West,Metro within 1 km,8371000,8439
+985,Guindy,1024,Residential,20,West,IT park / SEZ nearby,16180000,15801
+986,Koyambedu,1171,Residential,15,East,Metro within 1 km,22809000,19478
+987,Chromepet,4231,Residential,35,East,Metro within 1 km,51254000,12114
+988,Porur,1720,Residential,35,East,IT park / SEZ nearby,19783000,11502
+989,Avadi,841,Residential,25,East,IT park / SEZ nearby,6612000,7862
+990,Avadi,4497,Residential,15,East,School / Hospital cluster,29936000,6657
+991,Tambaram,4695,Residential,25,East,IT park / SEZ nearby,43426000,9249
+992,Tambaram,2879,Residential,20,West,Highway access,26615000,9245
+993,Pallavaram,1388,Commercial,40,East,IT park / SEZ nearby,20380000,14683
+994,Virugambakkam,1314,Commercial,10,North,School / Hospital cluster,23446000,17843
+995,Tambaram,3449,Commercial,15,East,School / Hospital cluster,35807000,10382
+996,Anna Nagar,1375,Commercial,15,East,School / Hospital cluster,37818000,27504
+997,Virugambakkam,4626,Residential,15,West,IT park / SEZ nearby,72423000,15656
+998,Medavakkam,2847,Commercial,25,West,IT park / SEZ nearby,33377000,11724
+999,Adyar,678,Residential,20,East,Metro within 1 km,15015000,22146
+1000,Nerkundram,4526,Commercial,15,West,Metro within 1 km,74286000,16413
